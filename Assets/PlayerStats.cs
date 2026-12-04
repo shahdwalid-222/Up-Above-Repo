@@ -47,9 +47,13 @@ public class PlayerStats : MonoBehaviour
                 sr.enabled=true;
             }
          }
+         if (BallonscoreUI != null){
           BallonscoreUI.text = " " + score;
+          }
+        if (BallsscoreUI != null){
           BallsscoreUI.text = " " + score1;
-    } 
+        }
+    }
 
     void spriteFlicker()
     {
