@@ -1,0 +1,959 @@
+fileFormatVersion: 2
+guid: 5635c10e1be040a43a34b0c2171c0fe1
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Carl_Spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 1559
+        width: 132
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2361b1030e0e6a1428ed10c148893b97
+      internalID: -1800831772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1558
+        width: 133
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e363a091cdbd7b34086fac243a24febf
+      internalID: -566831831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1559
+        width: 136
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19199c8455c45764691dfeff7b33ae64
+      internalID: 337033937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 1559
+        width: 136
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ea4de6885b6afc49b053f71ec116093
+      internalID: 1215731439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1354
+        width: 142
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a343d680262cdd47b044fcec5332b83
+      internalID: -1322959747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1353
+        width: 143
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 431c590a12b82304caf80dfd1c48578b
+      internalID: -1082691000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 1354
+        width: 136
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4839275ca4ee4a541a3382700c833bce
+      internalID: 976282587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 1353
+        width: 140
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b2cc570a76f3ee47aa9a22549eb86cd
+      internalID: 1100695925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1167
+        width: 135
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 021843070fa01364a899cc4546db24c4
+      internalID: -1393594698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1166
+        width: 138
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45a484c641639c94ab447fb97575f40d
+      internalID: 1183807221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1166
+        width: 138
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a04beb5fae64df4ba438f83b80f937a
+      internalID: 822027148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 1166
+        width: 145
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0819294ac5daccd4b93b4b8b15337120
+      internalID: 825966746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 988
+        width: 139
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e784d3a5c3428ed48a0a2fe5078e6657
+      internalID: -813250686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 988
+        width: 143
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7a8c6ec8c89fda42bf6b5fffca2507f
+      internalID: -24446356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 990
+        width: 150
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dfce603f2d158f46820a279f4c245ed
+      internalID: 287096090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 988
+        width: 146
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b495231866cf3b4f9df7709271c6239
+      internalID: -1250762859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 782
+        width: 126
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e986fe044ab53a14c94381f02307a45e
+      internalID: 1186237020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 782
+        width: 139
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b52cd410764b8704c913d1f03e70386f
+      internalID: 1189710679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 783
+        width: 150
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85797830f0787d94ea6381319daa9162
+      internalID: -328060488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 782
+        width: 131
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 297cd1de221c48d4692e5c9f1f336903
+      internalID: -676260137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 605
+        width: 138
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be52c6af21085474b8a07827d802f07f
+      internalID: 676675495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 620
+        width: 141
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a77f8ff5f64250f4aaaddf5f9b459dd7
+      internalID: 800986446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 628
+        width: 138
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e9399579cc4bb14e9273a20501187cf
+      internalID: -1813852729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 604
+        width: 136
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98a6892082c14a543a587ac4c635b4f8
+      internalID: 65563326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_24
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 421
+        width: 140
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2769e5d04a4f61749ad4d7899be7eb38
+      internalID: 545423370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_25
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 445
+        width: 138
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d7b4d9c8407c0649865038e85f9a5fc
+      internalID: 237555076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_26
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 464
+        width: 161
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b13139650c05654c81fb86fdf5a1d40
+      internalID: 951488633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_27
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 421
+        width: 142
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 369701cdc3c896d4da7b6afd385b17a1
+      internalID: 1295244969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_28
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 423
+        width: 75
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f254a30c8d76c484e84ebdb6b4ecb6d0
+      internalID: -1525446410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_29
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 245
+        width: 116
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c9f334c0176304479c4134a9ac17216
+      internalID: 1384363022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_30
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 247
+        width: 160
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d175c96351b4c2479f4e7a9b719000a
+      internalID: 695852536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_31
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 248
+        width: 201
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c097229110cc754aa2dc701523f8c59
+      internalID: -881322458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_32
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 245
+        width: 119
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b1a6527cf0e7354f9081307092f314f
+      internalID: -417912021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_33
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 46
+        width: 123
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9730e41e527f944db03d33bfb9b59ce
+      internalID: 1946562555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_34
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 46
+        width: 153
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ffce302f309deb4f9c7872132eca04d
+      internalID: -1957632349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_35
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 169
+        width: 66
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8804c34bccce874f81b2bb587177329
+      internalID: 2023466819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_36
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 46
+        width: 165
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25e4e38bec255ea47be002a2622ccc8f
+      internalID: -1140579743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carl_Spritesheet_37
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 52
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cb555e09a6576d4bb2bcf7c6348ac9b
+      internalID: 1518843594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Carl_Spritesheet_25: 237555076
+      Carl_Spritesheet_20: 676675495
+      Carl_Spritesheet_11: 825966746
+      Carl_Spritesheet_13: -24446356
+      Carl_Spritesheet_14: 287096090
+      Carl_Spritesheet_15: -1250762859
+      Carl_Spritesheet_1: -566831831
+      Carl_Spritesheet_6: 976282587
+      Carl_Spritesheet_33: 1946562555
+      Carl_Spritesheet_22: -1813852729
+      Carl_Spritesheet_3: 1215731439
+      Carl_Spritesheet_37: 1518843594
+      Carl_Spritesheet_34: -1957632349
+      Carl_Spritesheet_2: 337033937
+      Carl_Spritesheet_10: 822027148
+      Carl_Spritesheet_16: 1186237020
+      Carl_Spritesheet_26: 951488633
+      Carl_Spritesheet_12: -813250686
+      Carl_Spritesheet_8: -1393594698
+      Carl_Spritesheet_17: 1189710679
+      Carl_Spritesheet_21: 800986446
+      Carl_Spritesheet_24: 545423370
+      Carl_Spritesheet_7: 1100695925
+      Carl_Spritesheet_18: -328060488
+      Carl_Spritesheet_32: -417912021
+      Carl_Spritesheet_35: 2023466819
+      Carl_Spritesheet_27: 1295244969
+      Carl_Spritesheet_31: -881322458
+      Carl_Spritesheet_28: -1525446410
+      Carl_Spritesheet_30: 695852536
+      Carl_Spritesheet_4: -1322959747
+      Carl_Spritesheet_23: 65563326
+      Carl_Spritesheet_0: -1800831772
+      Carl_Spritesheet_19: -676260137
+      Carl_Spritesheet_5: -1082691000
+      Carl_Spritesheet_29: 1384363022
+      Carl_Spritesheet_9: 1183807221
+      Carl_Spritesheet_36: -1140579743
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
