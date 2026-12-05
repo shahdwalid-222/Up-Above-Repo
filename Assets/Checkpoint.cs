@@ -15,9 +15,9 @@ public class Checkpoint : MonoBehaviour
     {
         
     }
-    void onTriggerEnter2D (Collider2D other)
+    void OnTriggerEnter2D (Collider2D other)
     {
-        if(other.tag=="player")
+        if(other.tag=="Player")
         FindObjectOfType<LevelManager>().CurrentCheckpoint=this.gameObject; 
     }
 }
