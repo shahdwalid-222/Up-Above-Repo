@@ -3,7 +3,8 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 2
-  tags: []
+  tags:
+  - Wall
   layers:
   - Default
   - TransparentFX
@@ -46,4 +47,7 @@ TagManager:
     locked: 0
   - name: FG
     uniqueID: 2652081991
+    locked: 0
+  - name: Ground
+    uniqueID: 4266354047
     locked: 0

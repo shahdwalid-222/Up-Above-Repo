@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class damageTest : MonoBehaviour
 {
-        public AudioClip Damagesound;
+    public AudioClip Damagesound;
 
     // Start is called before the first frame update
     void Start()
@@ -18,11 +18,17 @@ public class damageTest : MonoBehaviour
         
     }
 
-     void OnTriggerEnter2D(Collider2D other)
+    // Changed from OnTriggerEnter2D to OnCollisionEnter2D for physical contact
+    void OnCollisionEnter2D(Collision2D collision)
     {
-         AudioScript.Instance.PlayMusicSFX(Damagesound);
-        if(other.tag == "Player"){
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            if (AudioScript.Instance != null && Damagesound != null)
+            {
+                AudioScript.Instance.PlayMusicSFX(Damagesound);
+            }
+            
             FindObjectOfType<PlayerStats>().TakeDamage(1);
-    }
+        }
     }
 }
