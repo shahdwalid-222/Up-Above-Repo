@@ -28,10 +28,16 @@ public class PlayerStats : MonoBehaviour
 
     // Start is called before the first frame update
     void Start()
+{
+    anim = GetComponent<Animator>();
+    sr = GetComponent<SpriteRenderer>();
+
+    if (FullHeart == null)
     {
-        anim = GetComponent<Animator>();
-        sr=GetComponent<SpriteRenderer>();
+        GameObject bar = GameObject.Find("GreenBar");
+        if (bar != null) FullHeart = bar.GetComponent<Image>();
     }
+}
 
     // Update is called once per frame
     void Update()
@@ -44,6 +50,9 @@ public class PlayerStats : MonoBehaviour
             if (immunityTime >=immunityDuration)
             {
                 isImmune=false;
+            sr.enabled=true;
+            if (FullHeart != null) FullHeart.enabled = true;
+
                 sr.enabled=true;
             }
          }
@@ -64,44 +73,67 @@ public class PlayerStats : MonoBehaviour
         else if (flickerTime>=flickerDuration)
         {
             sr.enabled = !(sr.enabled);
+            sr.enabled = !(sr.enabled);
+
+        if (FullHeart != null) FullHeart.enabled = sr.enabled;
+
             flickerTime=0;
         }
     }
 
      public void TakeDamage(int damage)
+{
+    if (anim.GetBool("isDamage") || isActive)
     {
-        if (anim.GetBool("isDamage") || isActive)
-        {
-            return;
-        }
-        anim.SetBool("isDamage",true);
-        
-        if (isImmune == false)
+        return;
+    }
+    anim.SetBool("isDamage", true);
+
+   if (isImmune == false)
+{
+    int oldHearts = (health + 1) / 2;
+
+    health = health - damage;
+    if (health < 0) health = 0;
+    hearts = (health + 1) / 2;
+    if (FullHeart != null) FullHeart.fillAmount = health / 10f;
+
+    if (health == 0)
     {
-        health = health-damage;
-        if (health<0) 
-            health=0;
-            hearts = (health + 1) / 2;
-            FullHeart.fillAmount= this.health/10f;
-        if(hearts>0 && health==0)
-        {
-            FindObjectOfType<LevelManager>().RespawnPlayer();
-            health=2; 
-            FullHeart.fillAmount= this.health/10f;
-            hearts--;
-        }
-        else if (hearts==0 && health==0)
-        {
-            Debug.Log("GameOver");
-            Destroy(this.gameObject);
-        }
-        Debug.Log("Player Health:" + health.ToString());
-        Debug.Log("Player Hearts:" + hearts.ToString());  
+        LevelManager lm = FindObjectOfType<LevelManager>();
+        if (lm != null) lm.RespawnPlayer();
+        health = 10;
+        if (FullHeart != null) FullHeart.fillAmount = 1f;
     }
-        isImmune=true;
-        immunityTime=0f;
+    else if (hearts < oldHearts)      // lost a whole heart
+    {
+        LevelManager lm = FindObjectOfType<LevelManager>();
+        if (lm != null) lm.RespawnPlayer();
     }
-    
+}
+}
+
+
+
+public void FallDamage()
+{
+    health = health - 1;                         
+    if (health < 0) health = 0;
+    hearts = (health + 1) / 2;
+    if (FullHeart != null) FullHeart.fillAmount = health / 10f;
+
+    LevelManager lm = FindObjectOfType<LevelManager>();
+    if (lm != null) lm.RespawnPlayer();
+
+    if (health == 0)
+    {
+        health = 10;
+        if (FullHeart != null) FullHeart.fillAmount = 1f;
+    }
+
+    isImmune = true;       // short flicker after the fall
+    immunityTime = 0f;
+}
    
 
     public void EndDamage()

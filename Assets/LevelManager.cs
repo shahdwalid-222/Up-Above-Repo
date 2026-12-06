@@ -4,25 +4,27 @@ using UnityEngine;
 
 public class LevelManager : MonoBehaviour
 {
-    public GameObject CurrentCheckpoint;
+    public Checkpoint currentCheckpoint;   // starts empty, then updated
+    private GameObject player;
+    private Vector3 startPosition;
 
     void Start()
     {
-        CurrentCheckpoint = null;
-    }
-
-    void Update()
-    {
-        
+        player = FindObjectOfType<PlayerStats>().gameObject;
+        startPosition = player.transform.position;   // used before any checkpoint
     }
 
     public void RespawnPlayer()
     {
-        CarlControl player = FindObjectOfType<CarlControl>();
+        if (player == null) return;
 
-        if (player != null && CurrentCheckpoint != null)
-        {
-            player.transform.position = CurrentCheckpoint.transform.position;
-        }
+        Vector3 target = (currentCheckpoint != null)
+            ? currentCheckpoint.transform.position
+            : startPosition;
+
+                target.z = player.transform.position.z;   
+                player.transform.position = target;
+        Rigidbody2D rb = player.GetComponent<Rigidbody2D>();
+        if (rb != null) rb.velocity = Vector2.zero;
     }
 }

@@ -35,7 +35,6 @@ public class KevinEscape : MonoBehaviour
                 peak = landing + new Vector3(0f, jumpHeight, 0f);
                 nextPoint++;
                 
-                Debug.Log("Kevin jumping to point " + nextPoint + " at " + landing);
 
                 jumping = true;
                 goingUp = true;
