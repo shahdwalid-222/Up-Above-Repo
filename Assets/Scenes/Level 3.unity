@@ -2781,7 +2781,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7bf85b607dde78246b3e937937ad5f78, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  currentCheckpoint: {fileID: 0}
+  currentCheckpoint: {fileID: 1228319289}
 --- !u!4 &938282119
 Transform:
   m_ObjectHideFlags: 0
