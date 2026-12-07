@@ -6,9 +6,8 @@ using TMPro;
 
 public class HouseStats : MonoBehaviour
 {
-    public int balloons;
-    public TextMeshProUGUI ballonsUI;
-
+    public int balloons,shields;
+    public TextMeshProUGUI ballonsUI,shieldUI;
 
     // Start is called before the first frame update
     void Start()
@@ -19,6 +18,7 @@ public class HouseStats : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        shieldUI.text = "" + shields;
         ballonsUI.text = "" + balloons;
         if (balloons <= 0){
             Destroy(gameObject);
@@ -31,6 +31,10 @@ public class HouseStats : MonoBehaviour
                 balloons--;
                 Destroy(other.gameObject);
             }
+        }
+        else if (other.tag == "Shield"){
+            shields++;
+            Destroy(other.gameObject);
         }
     }
 }

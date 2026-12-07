@@ -1,20 +1,29 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
+using TMPro;
 
 public class HouseController : MonoBehaviour
 {
 
+        private Rigidbody2D rb;
+        private HouseStats houseStats;
+
         private Animator anim;
 
 
-        public KeyCode W,A,S,D,Sheild;
-        public float speed,height;
+        public KeyCode W,A,S,D,Sh;
+        public float speed,height,shieldDuration;
+        private float shieldTimer;
+        public Image shieldDurationUI;
 
         public GameObject shield;
     // Start is called before the first frame update
     void Start()
     {
+        houseStats = FindObjectOfType<HouseStats>();
+        rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
         shield.SetActive(false);
     }
@@ -24,34 +33,52 @@ public class HouseController : MonoBehaviour
     {
         // up
         if(Input.GetKey(W)){
-            GetComponent<Rigidbody2D>().velocity = new Vector2(GetComponent<Rigidbody2D>().velocity.x,height);
+            rb.velocity = new Vector2(rb.velocity.x,height);
         }
 
         // left
         if(Input.GetKey(A)){
-            GetComponent<Rigidbody2D>().velocity = new Vector2(-speed,GetComponent<Rigidbody2D>().velocity.y);
+            rb.velocity = new Vector2(-speed,rb.velocity.y);
         }
 
         // down
         if(Input.GetKey(S)){
-            GetComponent<Rigidbody2D>().velocity = new Vector2(GetComponent<Rigidbody2D>().velocity.x,-height);
+            rb.velocity = new Vector2(rb.velocity.x,-height);
         }
 
         // right
         if(Input.GetKey(D)){
-            GetComponent<Rigidbody2D>().velocity = new Vector2(speed,GetComponent<Rigidbody2D>().velocity.y);
+            rb.velocity = new Vector2(speed,rb.velocity.y);
         }
 
         // sheild ability
-        if (Input.GetKey(Sheild)){
-            shield.SetActive(true);
+        if (Input.GetKeyDown(Sh)){
+            if (houseStats.shields > 0 && !shield.activeSelf){
+                    houseStats.shields--;
+                    shield.SetActive(true);
+                    shield.GetComponent<Collider2D>().enabled = true;
+                    shieldTimer = 0;
+                }
+            }
+
+        // shield duration
+        if (shield.activeSelf && shieldTimer < shieldDuration){
+                shieldTimer += Time.deltaTime;
+                if (shieldTimer >= shieldDuration){
+                    shield.GetComponent<SheildController>().EndShield();
+                }
+            }
+    
+        // shield duration UI
+        if (shield.activeSelf){
+                shieldDurationUI.fillAmount =
+                1 - (shieldTimer / shieldDuration);
             }
         else{
-            shield.SetActive(false);
+                shieldDurationUI.fillAmount = 0;
             }
         
-
-        anim.SetFloat("MoveX",GetComponent<Rigidbody2D>().velocity.x/speed);
-        anim.SetFloat("MoveY",GetComponent<Rigidbody2D>().velocity.y/height);
+        anim.SetFloat("MoveX",rb.velocity.x/speed);
+        anim.SetFloat("MoveY",rb.velocity.y/height);
     }
 }
