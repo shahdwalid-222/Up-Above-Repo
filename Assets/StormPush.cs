@@ -1,35 +1,79 @@
-using System.Collections; 
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
 public class StormPush : EnemyController4
 {
-    public Transform player; // Reference to the player's Transform (assign Carl in the Inspector)
+    public Transform player; // Reference to Carl's Transform (assign Carl in the Inspector)
+    public float pushForce = 3f; // Push strength (keep below Carl's speed of 7 so he can still move)
 
-    void FixedUpdate() 
+    [Header("Storm Offset & Limits")]
+    public float followOffset = 1.8f; // Distance behind Carl so the storm stays a step behind instead of on top
+    public Transform leftWall;          // Assign left wall (e.g., Wall or Wall (2))
+    public Transform rightWall;         // Assign right wall (e.g., Wall or Wall (2))
+
+    void FixedUpdate()
     {
-        if (player == null) return; // Exit early if no player Transform is assigned
+        if (player == null) return;
 
-        transform.position = Vector3.MoveTowards( transform.position, player.position, maxSpeed * Time.deltaTime); 
+        // Place target a step behind Carl based on which side the storm is on
+        float sideSign = (transform.position.x <= player.position.x) ? 1f : -1f;
+        float targetX = player.position.x - (sideSign * followOffset);
 
-        if (sr != null) 
+        if (leftWall != null && rightWall != null)
         {
-            if (player.position.x > transform.position.x) // True if the player is to the right of this object
+            float minX = Mathf.Min(leftWall.position.x, rightWall.position.x);
+            float maxX = Mathf.Max(leftWall.position.x, rightWall.position.x);
+            targetX = Mathf.Clamp(targetX, minX, maxX);
+        }
+
+        // Keep Y strictly constant so the storm never moves vertically even if Carl jumps
+        Vector3 targetPos = new Vector3(targetX, transform.position.y, transform.position.z);
+        Vector3 nextPos = Vector3.MoveTowards(transform.position, targetPos, maxSpeed * Time.deltaTime);
+
+        if (leftWall != null && rightWall != null)
+        {
+            float minX = Mathf.Min(leftWall.position.x, rightWall.position.x);
+            float maxX = Mathf.Max(leftWall.position.x, rightWall.position.x);
+            nextPos.x = Mathf.Clamp(nextPos.x, minX, maxX);
+        }
+
+        nextPos.y = transform.position.y;
+        transform.position = nextPos;
+
+        if (sr != null)
+        {
+            if (nextPos.x > transform.position.x + 0.001f)
             {
-                sr.flipX = false; // Face right (flip if your default sprite faces left)
+                sr.flipX = false;
             }
-            else if (player.position.x < transform.position.x) // True if the player is to the left of this object
+            else if (nextPos.x < transform.position.x - 0.001f)
             {
-                sr.flipX = true; // Flip horizontally to face left
+                sr.flipX = true;
             }
         }
     }
 
-    void OnTriggerEnter2D(Collider2D other)
+    // Pushes Carl even when idle, and pushes opposite to his input when moving (no damage)
+    void OnTriggerStay2D(Collider2D other)
     {
         if (other.tag == "Player")
         {
-            FindObjectOfType<PlayerStats>().TakeDamage(damage);
+            float moveInput = Input.GetAxisRaw("Horizontal");
+            float pushDirX;
+
+            if (moveInput != 0f)
+            {
+                // Push opposite to the movement direction Carl is pressing
+                pushDirX = -Mathf.Sign(moveInput);
+            }
+            else
+            {
+                // If Carl is standing still, push him away from the storm center horizontally
+                pushDirX = (other.transform.position.x >= transform.position.x) ? 1f : -1f;
+            }
+
+            other.transform.position += new Vector3(pushDirX * pushForce * Time.fixedDeltaTime, 0f, 0f);
         }
         else if (other.tag == "Wall")
         {

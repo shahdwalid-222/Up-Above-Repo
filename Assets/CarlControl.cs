@@ -14,6 +14,9 @@ public class CarlControl : MonoBehaviour
     private bool grounded ;
     public AudioClip Throwsound;
     public AudioClip Hitsound;
+    public GameObject tennisball;
+    public Transform ShootingPoint;
+    public float tennisballSpeed;
 
 
     // Start is called before the first frame update
@@ -21,6 +24,14 @@ public class CarlControl : MonoBehaviour
     {
         anim = GetComponent<Animator>();
     }   
+        //TAGROBA
+    public void throwTennis(){
+        GameObject Ball = Instantiate(tennisball,ShootingPoint.position,ShootingPoint.rotation);
+        Ball.GetComponent<Rigidbody2D>().velocity=new Vector2 (tennisballSpeed,0); 
+        Destroy (Ball,10f);
+    }
+     
+
 
     // Update is called once per frame
     void Update()
@@ -64,10 +75,12 @@ public class CarlControl : MonoBehaviour
             AudioScript.Instance.PlayMusicSFX(Hitsound);
         }
 
-        if(Input.GetKeyDown(T) && !isActive && !anim.GetBool("isDamage")){
+        if(Input.GetKeyDown(T) && !isActive && !anim.GetBool("isDamage") && PlayerStats.score1 > 0){
             isActive = true;
             anim.SetTrigger("Throw");
             AudioScript.Instance.PlayMusicSFX(Throwsound);
+            PlayerStats.score1--;
+
         }    
 
         bool crouching = Input.GetKey(C) && grounded && !anim.GetBool("isDamage");
