@@ -11,17 +11,15 @@ public class LevelManager : MonoBehaviour
         CurrentCheckpoint = null;
     }
 
-    void Update()
-    {
-        
-    }
-
     public void RespawnPlayer()
     {
         CarlControl player = FindObjectOfType<CarlControl>();
 
         if (player != null && CurrentCheckpoint != null)
         {
+            Rigidbody2D rb = player.GetComponent<Rigidbody2D>();
+            if (rb != null) rb.velocity = Vector2.zero;
+
             player.transform.position = CurrentCheckpoint.transform.position;
         }
     }

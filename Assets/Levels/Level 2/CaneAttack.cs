@@ -5,7 +5,7 @@ using UnityEngine;
 public class CaneAttack : MonoBehaviour
 {
     public GameObject caneHitbox;
-    public KeyCode attackKey = KeyCode.E;
+    public KeyCode attackKey = KeyCode.H;
     private Animator anim;
 
     // Start is called before the first frame update
@@ -27,7 +27,7 @@ public class CaneAttack : MonoBehaviour
     {
         anim.SetTrigger("Hit");
         caneHitbox.SetActive(true);
-        yield return new WaitForSeconds(0.2f);
+        yield return new WaitForSeconds(0.4f);
         caneHitbox.SetActive(false);
     }
 }

@@ -68,7 +68,7 @@ public class PlayerStats : MonoBehaviour
         }
     }
 
-     public void TakeDamage(int damage)
+    public void TakeDamage(int damage)
     {
         if (anim.GetBool("isDamage") || isActive)
         {
@@ -81,7 +81,7 @@ public class PlayerStats : MonoBehaviour
         health = health-damage;
         if (health<0) 
             health=0;
-            hearts = (health + 1) / 2;
+           
             FullHeart.fillAmount= this.health/10f;
         if(hearts>0 && health==0)
         {

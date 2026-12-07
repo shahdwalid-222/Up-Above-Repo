@@ -2,8 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class CameraZoom : MonoBehaviour
-{ private Camera Cam;
+public class CameraZoomm : MonoBehaviour
+{
+     private Camera Cam;
 public float TargetZoom=3;
 private float ScrollData;
 public float ZoomSpeed=3;

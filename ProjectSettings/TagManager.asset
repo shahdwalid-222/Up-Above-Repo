@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Wall
   - Cane
+  - Enemy
   layers:
   - Default
   - TransparentFX
