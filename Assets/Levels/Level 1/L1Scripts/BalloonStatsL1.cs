@@ -11,7 +11,7 @@ public class BalloonStatsL1 : MonoBehaviour
     public int balloons = 10;     // current balloons (health)
     public int maxBalloons = 10;  // the counter can never go above this
     public int lives = 3;         // how many times we can go back to a checkpoint
-    public int gameOverScene = 1; // scene number of L1GameOver in Build Settings
+    public int gameOverScene = 2; // scene number of L1GameOver in Build Settings
 
     public TextMeshProUGUI balloonUI; // the number on the balloon counter
 

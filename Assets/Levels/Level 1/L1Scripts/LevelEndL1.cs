@@ -8,7 +8,7 @@ using UnityEngine.SceneManagement;
 // Scene 2: Russell says we have to land, then the Level 1 Completed screen loads.
 public class LevelEndL1 : MonoBehaviour
 {
-    public int nextScene = 2;             // scene number in Build Settings
+    public int nextScene = 3;             // scene number in Build Settings
     public bool russellTalksFirst = false;
     public DialogueManagerL1 dialogueManager;
 
@@ -22,7 +22,7 @@ public class LevelEndL1 : MonoBehaviour
 
             if (russellTalksFirst == true)
             {
-                string[] dialogue = { "Russell: Mr. Fredricksen! The storm is too strong, the balloons can't hold much longer!",
+                string[] dialogue = { "Russell: Mr. Carl! The storm is too strong, the balloons can't hold much longer!",
                                       "Russell: I can see the ground down there. We have to land!",
                                       "Russell: Hold on tight, we're going down!" };
 

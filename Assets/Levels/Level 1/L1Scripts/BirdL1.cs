@@ -22,6 +22,16 @@ public class BirdL1 : MonoBehaviour
 
     private bool hasHit = false; // so one bird only hits once
 
+    // Random up/down movement, so the birds don't all fly in straight lines
+    public float maxUpDownSpeed = 2f;       // fastest the bird moves up or down
+    public float changeDirectionTime = 1f;  // pick a new up/down speed every second
+    private float upDownSpeed = 0f;
+    private float directionTimer = 0f;
+
+    // The bird turns around before it leaves the sky
+    public float skyTop = 4.5f;
+    public float skyBottom = -4.8f;
+
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -29,6 +39,7 @@ public class BirdL1 : MonoBehaviour
         sr.flipX = true; // the sprite looks right, so flip it to look left
         anim = GetComponent<Animator>();
         houseRB = FindObjectOfType<HouseControllerL1>().GetComponent<Rigidbody2D>();
+        upDownSpeed = Random.Range(-maxUpDownSpeed, maxUpDownSpeed); // random start direction
     }
 
     void Update()
@@ -39,7 +50,25 @@ public class BirdL1 : MonoBehaviour
         }
         else
         {
-            rb.velocity = new Vector2(-maxSpeed, 0f);
+            // Every second, choose a new random up/down speed
+            directionTimer = directionTimer + Time.deltaTime;
+            if (directionTimer >= changeDirectionTime)
+            {
+                directionTimer = 0f;
+                upDownSpeed = Random.Range(-maxUpDownSpeed, maxUpDownSpeed);
+            }
+
+            // Too high: go down. Too low: go up.
+            if (transform.position.y > skyTop && upDownSpeed > 0f)
+            {
+                upDownSpeed = -upDownSpeed;
+            }
+            if (transform.position.y < skyBottom && upDownSpeed < 0f)
+            {
+                upDownSpeed = -upDownSpeed;
+            }
+
+            rb.velocity = new Vector2(-maxSpeed, upDownSpeed);
         }
 
         timer = timer + Time.deltaTime;

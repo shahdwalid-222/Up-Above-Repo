@@ -139,8 +139,8 @@ MonoBehaviour:
   Cameraspeed: 3
   minX: -2
   maxX: 219.2
-  minY: -4.3
-  maxY: 1.4
+  minY: -2.5
+  maxY: -0.45
   offsetX: 4
   centerOnTarget: 0
 --- !u!114 &100002
@@ -231,7 +231,7 @@ MonoBehaviour:
   balloons: 10
   maxBalloons: 10
   lives: 3
-  gameOverScene: 1
+  gameOverScene: 2
   balloonUI: {fileID: 100423}
   lowBalloons: 3
   flickerTime: 0
@@ -3060,7 +3060,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5e1d0c7a2b3f4a6e8c9d1f2a3b4c5d6e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nextScene: 3
+  nextScene: 4
   russellTalksFirst: 1
   dialogueManager: {fileID: 100232}
 --- !u!1 &100710

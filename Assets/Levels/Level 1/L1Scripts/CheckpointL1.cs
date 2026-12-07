@@ -68,7 +68,7 @@ public class CheckpointL1 : MonoBehaviour
 
     void RussellTalks()
     {
-        string[] dialogue = { "Russell: I got the checkpoint, Mr. Fredricksen! I think that's worth a Wilderness Explorer badge!",
+        string[] dialogue = { "Russell: I got the checkpoint, Mr. Carl! I think that's worth a Wilderness Explorer badge!",
                               "Russell: Now if we lose all our balloons, we come back right here instead of the start.",
                               "Russell: Come back inside this checkpoint and press L if you want to hear me again!" };
 

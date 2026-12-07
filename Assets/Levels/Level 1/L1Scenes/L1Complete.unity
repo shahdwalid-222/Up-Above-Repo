@@ -325,8 +325,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f94b62e440f840beb406d95bf927ba05, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  level1Scene: 0
-  level2Scene: 4
+  level1Scene: 1
+  level2Scene: 5
 --- !u!1 &30
 GameObject:
   m_ObjectHideFlags: 0
