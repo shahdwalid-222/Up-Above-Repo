@@ -36,6 +36,15 @@ public class DialogueManagerL1 : MonoBehaviour
         continueButton.SetActive(false);
     }
 
+    // Press P to skip the dialogue (same as clicking the Skip button)
+    void Update()
+    {
+        if (isTalking == true && Input.GetKeyDown(KeyCode.P))
+        {
+            SkipDialogue();
+        }
+    }
+
     public void SetSentences(string[] sentences)
     {
         this.dialogueSentences = sentences;
