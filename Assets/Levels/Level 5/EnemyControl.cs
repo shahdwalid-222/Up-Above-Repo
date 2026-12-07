@@ -7,6 +7,7 @@ public class EnemyControl : MonoBehaviour
     public float maxSpeed=2;
     public int damage=1;
     public SpriteRenderer sr;
+   
     // Start is called before the first frame update
     void Start()
     {
@@ -33,6 +34,7 @@ public class EnemyControl : MonoBehaviour
         else if(other.tag =="Wall")
         {
             Flip();
+        
         }
     }
 }

@@ -47,7 +47,7 @@ public class PuzzlePieceUI : MonoBehaviour, IBeginDragHandler, IDragHandler, IEn
     public void OnDrag(PointerEventData eventData)
     {
         if (locked) return;
-        rt.anchoredPosition += eventData.delta / canvas.scaleFactor;
+        rt.anchoredPosition += eventData.delta / transform.parent.lossyScale.x;
     }
 
     public void OnEndDrag(PointerEventData eventData)

@@ -10,7 +10,8 @@ public class PuzzleManager : MonoBehaviour
 
     public int totalPieces = 5;
     public TMP_Text counterText;
-    public TMP_Text messageText;            
+    public TMP_Text messageText; 
+    public GameObject messagePanel;  
     public GameObject puzzlePanel;      
     public GameObject[] panelPieces; 
     public AudioSource sfxSource;       
@@ -29,6 +30,7 @@ public class PuzzleManager : MonoBehaviour
     {
         if (puzzlePanel != null) puzzlePanel.SetActive(false);
         if (messageText != null) messageText.text = "";
+        if (messagePanel != null) messagePanel.SetActive(false);
 
         // hide all pieces in the panel until they are collected
         foreach (GameObject p in panelPieces)
@@ -56,6 +58,7 @@ public class PuzzleManager : MonoBehaviour
     if (AllCollected())
     {
         if (messageText != null) messageText.text = "";
+        if (messagePanel != null) messagePanel.SetActive(false);
 
         // show the 5 pieces inside the panel
         foreach (GameObject p in panelPieces)
@@ -72,18 +75,16 @@ public class PuzzleManager : MonoBehaviour
 }
 
     public void ShowMessage(string msg)
-    {
-        if (messageText != null)
-        {
-            messageText.text = msg;
-            CancelInvoke("ClearMessage");
-            Invoke("ClearMessage", messageDuration);
-        }
-    }
+     {
+    if (messagePanel != null) messagePanel.SetActive(true);
+    if (messageText != null) messageText.text = msg;
+     }
+    
 
     void ClearMessage()
     {
         if (messageText != null) messageText.text = "";
+        if (messagePanel != null) messagePanel.SetActive(false);
     }
 
    void UpdateCounter()
