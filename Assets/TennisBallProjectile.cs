@@ -8,6 +8,14 @@ public class TennisBallProjectile : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
+        EnemyController4 enemy = other.GetComponentInParent<EnemyController4>();
+        if (enemy != null)
+        {
+            enemy.EnemyTakeDamage(damage);
+            Destroy(gameObject);
+            return;
+        }
+
         if (other.tag == "Enemy")
         {
             BlackDogBoss boss = other.GetComponent<BlackDogBoss>();
@@ -31,6 +39,14 @@ public class TennisBallProjectile : MonoBehaviour
 
     void OnCollisionEnter2D(Collision2D collision)
     {
+        EnemyController4 enemy = collision.gameObject.GetComponentInParent<EnemyController4>();
+        if (enemy != null)
+        {
+            enemy.EnemyTakeDamage(damage);
+            Destroy(gameObject);
+            return;
+        }
+
         if (collision.gameObject.tag == "Enemy")
         {
             BlackDogBoss boss = collision.gameObject.GetComponent<BlackDogBoss>();

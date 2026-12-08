@@ -4745,7 +4745,7 @@ MonoBehaviour:
   minX: 0
   maxX: 200
   minY: 0
-  maxY: 4.5
+  maxY: 2
 --- !u!114 &1213866347
 MonoBehaviour:
   m_ObjectHideFlags: 0

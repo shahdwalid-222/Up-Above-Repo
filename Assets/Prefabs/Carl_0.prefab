@@ -165,6 +165,9 @@ MonoBehaviour:
     m_Bits: 8
   Throwsound: {fileID: 8300000, guid: 49de1af01e1a83f41a5d9ec224874f61, type: 3}
   Hitsound: {fileID: 8300000, guid: db04aef4464c41e489074c8108f27a82, type: 3}
+  tennisball: {fileID: 8383610727997590556, guid: e04b4c5e282bf124d976ba322f5e15dc, type: 3}
+  ShootingPoint: {fileID: 0}
+  tennisballSpeed: 10
 --- !u!95 &5876178780708066806
 Animator:
   serializedVersion: 4

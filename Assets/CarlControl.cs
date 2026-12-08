@@ -19,6 +19,37 @@ public class CarlControl : MonoBehaviour
     public Transform ShootingPoint;
     public float tennisballSpeed;
     private bool hasThrownInCurrentAction = false;
+    public float caneRange = 0.8f;
+    public float caneRadius = 0.8f;
+    public int caneDamage = 1;
+
+    void CaneHit()
+    {
+        SpriteRenderer sr = GetComponent<SpriteRenderer>();
+        float dir = (sr != null && sr.flipX) ? 1f : -1f;
+        Vector2 hitPoint = new Vector2(transform.position.x + dir * caneRange, transform.position.y);
+
+        Collider2D[] hits = Physics2D.OverlapCircleAll(hitPoint, caneRadius);
+        List<GameObject> alreadyHit = new List<GameObject>();
+
+        foreach (Collider2D h in hits)
+        {
+            BlackDogBoss boss = h.GetComponentInParent<BlackDogBoss>();
+            if (boss != null && !alreadyHit.Contains(boss.gameObject))
+            {
+                alreadyHit.Add(boss.gameObject);
+                boss.EnemyTakeDamage(caneDamage);
+                continue;
+            }
+
+            EnemyController4 enemy = h.GetComponentInParent<EnemyController4>();
+            if (enemy != null && !alreadyHit.Contains(enemy.gameObject))
+            {
+                alreadyHit.Add(enemy.gameObject);
+                enemy.EnemyTakeDamage(caneDamage);
+            }
+        }
+    }
 
 
     void Start()
@@ -29,14 +60,20 @@ public class CarlControl : MonoBehaviour
     public void throwTennis()
 {
     if (hasThrownInCurrentAction) return;
-    if (tennisball == null || ShootingPoint == null) return;
+    if (tennisball == null) return;
 
     hasThrownInCurrentAction = true;
 
-    GameObject Ball = Instantiate(tennisball, ShootingPoint.position, ShootingPoint.rotation);
-
     SpriteRenderer sr = GetComponent<SpriteRenderer>();
     float dir = (sr != null && sr.flipX) ? 1f : -1f;
+
+    Vector3 spawnPos = transform.position + new Vector3(dir * 0.76f, 0f, 0f);
+    if (ShootingPoint != null)
+    {
+        spawnPos = ShootingPoint.position;
+    }
+
+    GameObject Ball = Instantiate(tennisball, spawnPos, Quaternion.identity);
 
     Rigidbody2D rb = Ball.GetComponent<Rigidbody2D>();
     if (rb != null)
@@ -51,6 +88,14 @@ public class CarlControl : MonoBehaviour
 
     void Update()
     {
+        if (anim.GetBool("isDamage"))
+        {
+            end();
+            anim.ResetTrigger("Hit");
+            anim.ResetTrigger("Throw");
+            anim.ResetTrigger("Roll");
+        }
+
         if(Input.GetKeyDown(sb) && grounded){
             GetComponent<Rigidbody2D>().velocity = new Vector2( GetComponent<Rigidbody2D>().velocity.x,height);
         }
@@ -85,10 +130,11 @@ public class CarlControl : MonoBehaviour
             anim.SetTrigger("Roll");
         }
 
-        if(Input.GetKeyDown(H) && !isActive){
+        if(Input.GetKeyDown(H) && !isActive && !anim.GetBool("isDamage")){
             isActive = true;
             anim.SetTrigger("Hit");
             AudioScript.Instance.PlayMusicSFX(Hitsound);
+            CaneHit();
         }
 
         if (Input.GetKeyDown(T) && !isActive && !anim.GetBool("isDamage") && PlayerStats.score1 > 0)
