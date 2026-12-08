@@ -10,7 +10,7 @@ public class LevelManager : MonoBehaviour
 
     void Start()
     {
-        player = FindObjectOfType<PlayerStatsL3>().gameObject;
+        player = FindObjectOfType<PlayerStats>().gameObject;
         startPosition = player.transform.position;   // used before any checkpoint
     }
 

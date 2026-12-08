@@ -46,7 +46,7 @@ public class BeePatrol : MonoBehaviour
     {
         if (other.tag == "Player")
         {
-            FindObjectOfType<PlayerStatsl3>().TakeDamage(damage);
+            FindObjectOfType<PlayerStats>().TakeDamage(damage);
         }
     }
 }

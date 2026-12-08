@@ -8,7 +8,7 @@ public class DeadlyDrop : MonoBehaviour
     {
         if (other.gameObject.tag == "Player")
         {
-            other.GetComponent<PlayerStatsL3>().FallDamage();
+            other.GetComponent<PlayerStats>().FallDamage();
         }
     }
 }
