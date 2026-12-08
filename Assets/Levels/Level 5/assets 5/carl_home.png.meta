@@ -1,0 +1,2235 @@
+fileFormatVersion: 2
+guid: f29c29c171da92444b387aa5a3d9fa1c
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: carl_home_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 622
+        width: 166
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 091d9cb6092ea6249b4b33357fc8c446
+      internalID: -1695082926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_1
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 810
+        width: 154
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c575428562168194aab2408a333680dc
+      internalID: -1574500677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_2
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 811
+        width: 242
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef1a06293ffc73c46a7337a0564e3ed0
+      internalID: -1120273618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_3
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 681
+        width: 71
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 858f8d075aac6354c8472a114db48ba7
+      internalID: -93887003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_4
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 686
+        width: 56
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97ed6041bdb002d4d8bd308af05860ca
+      internalID: -566692000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_5
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 687
+        width: 55
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07af897876424ae428599fef1b9f4aec
+      internalID: 1918851044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_6
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 690
+        width: 52
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9df8116da9d0cc94b95bcf8dc2d37e25
+      internalID: -707246908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_7
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 693
+        width: 53
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08137b6288b086d47a6a9940021fbe2a
+      internalID: -1875355101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_8
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 698
+        width: 53
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1eed3d3bb710df4d9588bdf9a8dd674
+      internalID: 5385272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_9
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 698
+        width: 56
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a03be7eb6580fd4eaccf8c73c70e66e
+      internalID: -38363334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_10
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 693
+        width: 55
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 570133637e7eb3f4b9094fe90b1d83d1
+      internalID: 1868497009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_11
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 696
+        width: 53
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 962e9d627aaa3184fbd7c75bbfaa3182
+      internalID: 419038858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_12
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 691
+        width: 53
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0186cd94e09c2d449aedac5aeb4ea10c
+      internalID: -1648497379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_13
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 689
+        width: 55
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7b9cad09f78d1741826be52b1e1ce06
+      internalID: 451652077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_14
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 689
+        width: 60
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d33b88d561a7e074c9181bd29d71c2f2
+      internalID: 139188106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_15
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 687
+        width: 57
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3a9320fb552f184b897e3e48d0bd039
+      internalID: -1021984443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_16
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 684
+        width: 57
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06b977101ce85f24a8818ca268fa10a9
+      internalID: -1500403331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_17
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 685
+        width: 57
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 700e2469fd5d9e5489e7f0567939d240
+      internalID: -232540629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_18
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 684
+        width: 53
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32c116a612813a54896c06d557aa3746
+      internalID: 1467961931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_19
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 643
+        width: 172
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 862817226c6bba149a5ea46827912279
+      internalID: -194195487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_20
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 532
+        width: 57
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce5d0291f19f62947974f0879e0ba783
+      internalID: 1261591481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_21
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 540
+        width: 57
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dc23c73d317cf448b2dede4872ea633
+      internalID: -951507381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_22
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 641
+        width: 179
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcf6f742ab6f4fb4981e805fb90ad400
+      internalID: 849441725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_23
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 582
+        width: 69
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d2f4c7572f955a449a819e67541d037
+      internalID: 767243061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_24
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 498
+        width: 54
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ada715ed754d87449b1daaef3f6dadb
+      internalID: 284441355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_25
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 504
+        width: 55
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 830bc925de9af2b4d90b8cd7ce5a2379
+      internalID: 1526902352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_26
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 510
+        width: 55
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b6d40932d705a348b69044f9169201c
+      internalID: -1754266418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_27
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 522
+        width: 55
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb38676343ecf81459762fbfb177cff2
+      internalID: -375171480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_28
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 515
+        width: 56
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c155fdf01961df24cb627d433135cd15
+      internalID: -1701876686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_29
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 516
+        width: 58
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71df49cb38cfa424e9ee9ae48341a3fa
+      internalID: -202380122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_30
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 507
+        width: 59
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94bc23ad94ed620459395e387ea0929c
+      internalID: -2023543966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_31
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 505
+        width: 60
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33be556092450d84fac08703a9b1303d
+      internalID: -1617505809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_32
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 485
+        width: 59
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ded4693d8da4ae7469235d322de33bda
+      internalID: -2135270179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_33
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 472
+        width: 56
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9aed18fab6f8304c8153b191a60b75b
+      internalID: -611959576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_34
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 561
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a46ce33650bb8464f8367f145e56574a
+      internalID: 1397607137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_35
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 563
+        width: 42
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9c0124b9edfabc439dde8637b71d9f3
+      internalID: 2124613072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_36
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 559
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1842907a831298f488e43fc560ad0d3a
+      internalID: 1357686243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_37
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 561
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b88d947b40d5a143872a44aa7e5498d
+      internalID: 919029981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_38
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 466
+        width: 54
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c3e02b2664e31a498fede75dfdd6563
+      internalID: 1864781488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_39
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 541
+        width: 64
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 714aa3f6903194e40a9c2b84527ff4ff
+      internalID: 1225067511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_40
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 537
+        width: 40
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d89a22010932c3746802b00a0e4b81f2
+      internalID: 1888833767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_41
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 541
+        width: 38
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecdf1c7e7032b394488b26380dfeeede
+      internalID: -717827275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_42
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 527
+        width: 163
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36141db2ec5c5cc4f8774113df6fa8cd
+      internalID: -694332017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_43
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 495
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b46b41dba3e2e34a940cf86cfbc3fb4
+      internalID: 395832014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_44
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 495
+        width: 48
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a591e280e9859f47b6a223d4ba045ee
+      internalID: -1633238973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_45
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 495
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e8eaa2a2588f6d4f85208742677949e
+      internalID: 1643513838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_46
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 495
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e44db0233fdec3a40a6ff97064b62423
+      internalID: 1017326379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_47
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 495
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67952139f59d7d64c9556fa456592b0e
+      internalID: 1537485976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_48
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 495
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ee7b90d6f7e7df43bbfbc84c5f472f5
+      internalID: 1551221581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_49
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 473
+        width: 33
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3690f9af717eb344096676f6acc24d77
+      internalID: -1494941942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_50
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 474
+        width: 48
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51d00aaacffa1394899c29ff7b765628
+      internalID: -914587286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_51
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 435
+        width: 261
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 315260c1d96316644b878f7850a1a212
+      internalID: -2064253605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_52
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 442
+        width: 223
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5475f6305972f341aa30a963a13baac
+      internalID: 610419015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_53
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 321
+        width: 51
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49a7edf7eb4941e47bce11a7adaef3b4
+      internalID: 1083575771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_54
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 320
+        width: 50
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 291e30c14b3c8774dbdc124969e284fb
+      internalID: -604519255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_55
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 320
+        width: 52
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fe5a98b91c3a554884f4fa9b057e520
+      internalID: -2048653284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_56
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 322
+        width: 52
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 662200042370f1a478a6ec28f4852a86
+      internalID: -478336992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_57
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 320
+        width: 56
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 970661a32efa4ef40947356c11af678a
+      internalID: 615841694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_58
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 319
+        width: 51
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 621fbc21732cf5f44a73ea7dc3761f83
+      internalID: -1007217135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_59
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 322
+        width: 52
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cfbda2df5a00104d8bc7cec7e30f8d3
+      internalID: -1229033815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_60
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 320
+        width: 53
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26b7fdc05d326324e8f22173eabd3be2
+      internalID: 8101031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_61
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 324
+        width: 54
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c674268286ced5241a0797daea74258e
+      internalID: -2033744049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_62
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 323
+        width: 56
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31a431f2eafb80943adcf01d04a87938
+      internalID: 1110645166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_63
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 310
+        width: 61
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e1806b30a2e4b946a9d9c5554d5401f
+      internalID: -980165792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_64
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 308
+        width: 60
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f894c8de8559e54d920cab74453db6d
+      internalID: -1022533875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_65
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 305
+        width: 62
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb6799233da5a9f48be607c0adb33c09
+      internalID: 1663255477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_66
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 302
+        width: 63
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbedc3e084058554b99c7a8ebc1b55fa
+      internalID: -1504071393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_67
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 302
+        width: 72
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ef785a975e778740b8b0fa8d708f83e
+      internalID: 1498713511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_68
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 302
+        width: 66
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66c9d952cd6769644aba8bf7d5a04488
+      internalID: -165006517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_69
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 302
+        width: 65
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c59b81fc838efbd429edce1d0652a5d4
+      internalID: -2132422274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_70
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 303
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 358d6b02081009947ad2323d3ab987c6
+      internalID: 1392591711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_71
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 302
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c36cbf589c490024082d3c28ddc312f7
+      internalID: 1541849936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_72
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 302
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 708a2558bf7b37944937de68ba9632e1
+      internalID: -1009560561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_73
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 302
+        width: 30
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9b5d29e86466124db9ff59c1a1d79db
+      internalID: -1035544562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_74
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 298
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00158acce2ae6c34fb60dbaedfd279fe
+      internalID: 1276313768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_75
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 303
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6396358d35567ac438f5adeba331d2d3
+      internalID: -775063112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_76
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 252
+        width: 195
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3a48df35bdf53e429c72a1c3b330922
+      internalID: -1082896349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_77
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 250
+        width: 150
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54c89eae2becd6140a52f88d709f21f7
+      internalID: -23559860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_78
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 254
+        width: 176
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba1ee1b802fd3bf46bb9242130e63075
+      internalID: -1803769614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_79
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 159
+        width: 67
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82f62ebbdf8c7c04cab36eee050b72b1
+      internalID: 1590955881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_80
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 162
+        width: 45
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f168d16e4658aa4189d669caeb41c7c
+      internalID: -254870483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_81
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 154
+        width: 49
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13717a61b91225042b08fc1b46aac77a
+      internalID: -1819620216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_82
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 149
+        width: 67
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e4baf8067e66b24cac86111105d400d
+      internalID: 1009670528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_83
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 142
+        width: 99
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a93e0c7e765bcde498a48f38d1d7b934
+      internalID: -1847640635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_84
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 142
+        width: 87
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8943f71eccf7ce7448ddef2eaa415ebb
+      internalID: -1130385846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_85
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 140
+        width: 95
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70d1a4602ec889a4ea3cbe9b3290c353
+      internalID: -774489108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_86
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 138
+        width: 96
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5a80320c81c80e449af2a7a4d2762e9
+      internalID: -1819993931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_87
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 139
+        width: 105
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6d3aaea6a2b44647b371ca4a36b119c
+      internalID: -849362211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_88
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 162
+        width: 73
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de1722abdc59a10418dd6ba10b975f95
+      internalID: -1540256959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_89
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 160
+        width: 82
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f4098f806b1b5644b33f8f2c66951dc
+      internalID: 1519813535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_90
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 158
+        width: 84
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e75a4f856c87ce7429a6995e26536f2d
+      internalID: 780353384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_91
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 144
+        width: 43
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c30411d34c073ef44b7dca8d25bd7914
+      internalID: -2011766082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_92
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 140
+        width: 54
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64bef35bf2f12f24794b0516108a258e
+      internalID: 613283571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_93
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 144
+        width: 38
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b50ba8cb63436a43826cf4da28d0272
+      internalID: -206194953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_94
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 140
+        width: 60
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d83c73c1d4edbd44da4e2257e99cc107
+      internalID: -1728323077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carl_home_95
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1265
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dcb3db315a61c942abc20579ae0e514
+      internalID: -854711868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      carl_home_33: -611959576
+      carl_home_10: 1868497009
+      carl_home_14: 139188106
+      carl_home_31: -1617505809
+      carl_home_13: 451652077
+      carl_home_51: -2064253605
+      carl_home_18: 1467961931
+      carl_home_7: -1875355101
+      carl_home_86: -1819993931
+      carl_home_83: -1847640635
+      carl_home_1: -1574500677
+      carl_home_61: -2033744049
+      carl_home_42: -694332017
+      carl_home_69: -2132422274
+      carl_home_0: -1695082926
+      carl_home_29: -202380122
+      carl_home_38: 1864781488
+      carl_home_48: 1551221581
+      carl_home_35: 2124613072
+      carl_home_22: 849441725
+      carl_home_44: -1633238973
+      carl_home_20: 1261591481
+      carl_home_92: 613283571
+      carl_home_47: 1537485976
+      carl_home_40: 1888833767
+      carl_home_19: -194195487
+      carl_home_71: 1541849936
+      carl_home_91: -2011766082
+      carl_home_76: -1082896349
+      carl_home_4: -566692000
+      carl_home_39: 1225067511
+      carl_home_68: -165006517
+      carl_home_66: -1504071393
+      carl_home_23: 767243061
+      carl_home_27: -375171480
+      carl_home_60: 8101031
+      carl_home_93: -206194953
+      carl_home_3: -93887003
+      carl_home_17: -232540629
+      carl_home_67: 1498713511
+      carl_home_36: 1357686243
+      carl_home_72: -1009560561
+      carl_home_63: -980165792
+      carl_home_74: 1276313768
+      carl_home_26: -1754266418
+      carl_home_11: 419038858
+      carl_home_89: 1519813535
+      carl_home_25: 1526902352
+      carl_home_32: -2135270179
+      carl_home_9: -38363334
+      carl_home_95: -854711868
+      carl_home_81: -1819620216
+      carl_home_8: 5385272
+      carl_home_62: 1110645166
+      carl_home_80: -254870483
+      carl_home_75: -775063112
+      carl_home_21: -951507381
+      carl_home_88: -1540256959
+      carl_home_34: 1397607137
+      carl_home_12: -1648497379
+      carl_home_46: 1017326379
+      carl_home_45: 1643513838
+      carl_home_49: -1494941942
+      carl_home_37: 919029981
+      carl_home_55: -2048653284
+      carl_home_50: -914587286
+      carl_home_24: 284441355
+      carl_home_30: -2023543966
+      carl_home_82: 1009670528
+      carl_home_79: 1590955881
+      carl_home_2: -1120273618
+      carl_home_90: 780353384
+      carl_home_28: -1701876686
+      carl_home_56: -478336992
+      carl_home_94: -1728323077
+      carl_home_16: -1500403331
+      carl_home_84: -1130385846
+      carl_home_87: -849362211
+      carl_home_41: -717827275
+      carl_home_65: 1663255477
+      carl_home_78: -1803769614
+      carl_home_15: -1021984443
+      carl_home_43: 395832014
+      carl_home_5: 1918851044
+      carl_home_54: -604519255
+      carl_home_53: 1083575771
+      carl_home_64: -1022533875
+      carl_home_6: -707246908
+      carl_home_85: -774489108
+      carl_home_52: 610419015
+      carl_home_77: -23559860
+      carl_home_70: 1392591711
+      carl_home_57: 615841694
+      carl_home_73: -1035544562
+      carl_home_59: -1229033815
+      carl_home_58: -1007217135
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

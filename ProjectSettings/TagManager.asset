@@ -7,6 +7,8 @@ TagManager:
   - Wall
   - Enemy
   - HouseBalloons
+  - Bridge
+  - Checkpoint
   layers:
   - Default
   - TransparentFX
@@ -16,7 +18,7 @@ TagManager:
   - UI
   - Player
   - StormLimit
-  - 
+  - Enemy
   - 
   - 
   - 
