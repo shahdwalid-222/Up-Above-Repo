@@ -5,7 +5,7 @@ using UnityEngine.UI;
 using UnityEngine.SceneManagement; 
 using TMPro;
 
-public class PlayerStats : MonoBehaviour
+public class PlayerStatsL3 : MonoBehaviour
 {
     private Animator anim;
     private bool isActive= false;

@@ -4,13 +4,13 @@ using UnityEngine;
 
 public class LevelManager : MonoBehaviour
 {
-    public Checkpoint currentCheckpoint;   // starts empty, then updated
+    public Checkpoint3 currentCheckpoint;    
     private GameObject player;
     private Vector3 startPosition;
 
     void Start()
     {
-        player = FindObjectOfType<PlayerStats>().gameObject;
+        player = FindObjectOfType<PlayerStatsL3>().gameObject;
         startPosition = player.transform.position;   // used before any checkpoint
     }
 

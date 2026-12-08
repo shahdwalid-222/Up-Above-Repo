@@ -18,7 +18,7 @@ public class Fruit : MonoBehaviour
     {
         if (other.gameObject.tag == "Player")
         {
-            FindObjectOfType<PlayerStats>().TakeDamage(damage);
+            FindObjectOfType<PlayerStatsL3>().TakeDamage(damage);
             Destroy(gameObject);
         }
     }

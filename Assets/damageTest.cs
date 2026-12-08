@@ -22,7 +22,7 @@ public class damageTest : MonoBehaviour
     {
          AudioScript.Instance.PlayMusicSFX(Damagesound);
         if(other.tag == "Player"){
-            FindObjectOfType<PlayerStats>().TakeDamage(1);
+            FindObjectOfType<PlayerStatsL3>().TakeDamage(1);
     }
     }
 }
