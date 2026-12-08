@@ -65,7 +65,7 @@ public class PuzzleBoard : MonoBehaviour
         }
     }
 
-    public int nextScene = 12;     // Level6 in Build Settings
+    public int nextScene = 14;     // Level 5 to 6 cutscene in Build Settings (then Level6)
     public int completedScene = 4; // Level Completed screen
 
     void LoadNext()

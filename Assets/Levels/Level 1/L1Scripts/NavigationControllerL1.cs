@@ -6,7 +6,9 @@ using UnityEngine.SceneManagement;
 // Lab 8 NavigationController for the Intro screen, the Game Over screen and the Level Complete screen
 // Scene numbers in Build Settings:
 // 0 Intro screen, 1 Level1Scene1, 2 L1GameOver, 3 Level1Scene2, 4 Level Completed screen, 5 IntroVideo,
-// 6 Level 2, 7 prescene level3, 8 Level 3, 9 Level 4 (Canyon), 10 BossFightscene, 11 Level 5, 12 Level6
+// 6 Level 2, 7 prescene level3, 8 Level 3, 9 Level 4 (Canyon), 10 BossFightscene, 11 Level 5, 12 Level6,
+// 13 Cutscene L1-L2, 14 Cutscene L5-L6, 15 Final Cutscene, 16 End Screen
+// (the Level Completed screen's Level2 Scene is set to 13 so Level 1 -> cutscene -> Level 2)
 public class NavigationControllerL1 : MonoBehaviour
 {
     public int introScene = 0;  // scene number of the Intro screen
@@ -52,5 +54,12 @@ public class NavigationControllerL1 : MonoBehaviour
     {
         nextLevel = -1;
         SceneManager.LoadScene(introScene); // every Quit button goes back to the Intro screen
+    }
+
+    public void onClickExitGame()
+    {
+        // End screen Quit button: close the whole game
+        // (Application.Quit is not in the labs: it closes the built game, it does nothing inside the Unity editor)
+        Application.Quit();
     }
 }

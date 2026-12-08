@@ -134,7 +134,7 @@ public class LevelManagerLvL6 : MonoBehaviour
         Invoke("ShowLevelCompleted", 2f);
     }
 
-    public int nextScene = 0;      // last level: Next goes back to the Intro screen
+    public int nextScene = 15;      // last level: Next plays the Final Cutscene (then the End Screen)
     public int completedScene = 4; // Level Completed screen
 
     void ShowLevelCompleted(){

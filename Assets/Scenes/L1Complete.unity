@@ -325,7 +325,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   level1Scene: 1
-  level2Scene: 6
+  level2Scene: 13
 --- !u!1 &30
 GameObject:
   m_ObjectHideFlags: 0
