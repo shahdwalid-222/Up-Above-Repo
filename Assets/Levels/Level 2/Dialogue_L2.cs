@@ -29,9 +29,8 @@ public class Dialogue_L2 : MonoBehaviour
     public IEnumerator TypeDialogue()
     {
         dialogueBox.SetActive(true);
-        isTalking = true;
         playerRB.constraints = RigidbodyConstraints2D.FreezePositionX | RigidbodyConstraints2D.FreezePositionY;
-
+        
         textDisplay.text = "";
         foreach (char letter in dialogueSentences[index].ToCharArray())
         {
@@ -40,16 +39,8 @@ public class Dialogue_L2 : MonoBehaviour
         }
     }
 
-    public bool isTalking = false;
-
     void Update()
     {
-        if (isTalking == true && Input.GetKeyDown(KeyCode.P))
-        {
-            SkipDialogue();
-            return;
-        }
-
         if (dialogueSentences != null && index < dialogueSentences.Length)
         {
             if (textDisplay.text == dialogueSentences[index])
@@ -70,25 +61,12 @@ public class Dialogue_L2 : MonoBehaviour
         }
         else
         {
-            EndDialogue();
+            textDisplay.text = "";
+            dialogueBox.SetActive(false);
+            dialogueSentences = null;
+            index = 0;
+            playerRB.constraints = RigidbodyConstraints2D.None;
+            playerRB.constraints = RigidbodyConstraints2D.FreezeRotation;
         }
-    }
-
-    public void SkipDialogue()
-    {
-        StopAllCoroutines();
-        continueButton.SetActive(false);
-        EndDialogue();
-    }
-
-    public void EndDialogue()
-    {
-        textDisplay.text = "";
-        dialogueBox.SetActive(false);
-        dialogueSentences = null;
-        index = 0;
-        playerRB.constraints = RigidbodyConstraints2D.None;
-        playerRB.constraints = RigidbodyConstraints2D.FreezeRotation;
-        isTalking = false;
     }
 }

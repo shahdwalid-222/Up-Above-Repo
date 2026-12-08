@@ -30,7 +30,6 @@ public class DialogueManagerPREL3 : MonoBehaviour
     public IEnumerator TypeDialogue()
     {
         dialogueBox.SetActive(true);
-        isTalking = true;
         playerRB.constraints = RigidbodyConstraints2D.FreezePositionX | RigidbodyConstraints2D.FreezePositionY;
 
         foreach (char letter in dialogueSentences[index].ToCharArray())
@@ -61,22 +60,5 @@ public class DialogueManagerPREL3 : MonoBehaviour
             SceneManager.LoadScene(nextScene);
         }
 
-    }
-
-    public bool isTalking = false;
-
-    void Update()
-    {
-        if (isTalking == true && Input.GetKeyDown(KeyCode.P))
-        {
-            SkipDialogue();
-        }
-    }
-
-    public void SkipDialogue()
-    {
-        StopAllCoroutines();
-        isTalking = false;
-        SceneManager.LoadScene(nextScene);
     }
 }

@@ -29,7 +29,6 @@ public class DialogueManager : MonoBehaviour
         textDisplay.text = "";
         continueButton.SetActive(false);
         dialogueBox.SetActive(true);
-        isTalking = true;
         playerRB.constraints = RigidbodyConstraints2D.FreezePositionX | RigidbodyConstraints2D.FreezePositionY;
 
         foreach (char letter in dialogueSentences[index].ToCharArray())
@@ -57,19 +56,6 @@ public class DialogueManager : MonoBehaviour
     }
     else
     {
-        EndDialogue();
-    }
-}
-
-    public void SkipDialogue()
-    {
-        StopAllCoroutines();
-        EndDialogue();
-    }
-
-    public void EndDialogue()
-    {
-        isTalking = false;
         textDisplay.text = "";
         continueButton.SetActive(false);
         dialogueBox.SetActive(false);
@@ -77,15 +63,12 @@ public class DialogueManager : MonoBehaviour
         index = 0;
         playerRB.constraints = RigidbodyConstraints2D.None;
         playerRB.constraints = RigidbodyConstraints2D.FreezeRotation;
+    
     }
-
-    public bool isTalking = false;
+}
 
     void Update()
     {
-        if (isTalking == true && Input.GetKeyDown(KeyCode.P))
-        {
-            SkipDialogue();
-        }
+
     }
 }

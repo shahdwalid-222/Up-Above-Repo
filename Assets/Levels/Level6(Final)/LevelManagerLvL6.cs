@@ -42,10 +42,6 @@ public class LevelManagerLvL6 : MonoBehaviour
 
     void Update()
     {
-        if (isTalking && Input.GetKeyDown(KeyCode.P)){
-            ContinueGame();
-        }
-
         if (levelCompleted){return;}
         if (isTakingOff){Takeoff();return;}
 
@@ -182,16 +178,12 @@ public class LevelManagerLvL6 : MonoBehaviour
     {
         house.canControl = false;
         dialoguePanel.SetActive(true);
-        isTalking = true;
     }
-
-    public bool isTalking = false;
 
 public void ContinueGame()
 {
     dialoguePanel.SetActive(false);
     house.canControl = true;
-    isTalking = false;
 }
 }
 
