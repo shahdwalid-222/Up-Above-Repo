@@ -3,9 +3,12 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class DialogueManager3 : MonoBehaviour
 {
+    public int nextScene = 9;
+    public int completedScene = 4;
     public TextMeshProUGUI textDisplay;
     private string[] dialogueSentences;
     private int index = 0;
@@ -56,7 +59,8 @@ public class DialogueManager3 : MonoBehaviour
         }
         else
         {
-            EndDialogue();
+            NavigationControllerL1.nextLevel = nextScene;
+            SceneManager.LoadScene(completedScene);
         }
 
 
@@ -75,18 +79,8 @@ public class DialogueManager3 : MonoBehaviour
     public void SkipDialogue()
     {
         StopAllCoroutines();
-        continueButton.SetActive(false);
-        EndDialogue();
-    }
-
-    public void EndDialogue()
-    {
-        textDisplay.text = "";
-        dialogueBox.SetActive(false);
-        this.dialogueSentences = null;
-        index = 0;
-        playerRB.constraints = RigidbodyConstraints2D.None;
-        playerRB.constraints = RigidbodyConstraints2D.FreezeRotation;
         isTalking = false;
+        NavigationControllerL1.nextLevel = nextScene;
+        SceneManager.LoadScene(completedScene);
     }
 }
