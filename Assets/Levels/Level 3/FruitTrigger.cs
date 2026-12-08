@@ -4,9 +4,9 @@ using UnityEngine;
 
 public class FruitTrigger : MonoBehaviour
 {
-    public GameObject fruitPrefab;   // your Fruit prefab
-    public int fruitCount = 1;       // how many fruits fall
-    public float spread = 2.1f;      // how far left/right of Carl they can fall
+    public GameObject fruitPrefab;
+    public int fruitCount = 1;
+    public float spread = 2.1f;
     public float heightAboveCamera = 2f;
     public bool onlyOnce = true;
 
@@ -26,7 +26,7 @@ public class FruitTrigger : MonoBehaviour
             {
                 Vector3 pos = new Vector3(
                     other.transform.position.x + Random.Range(-spread, spread),
-                    topY + i * 0.8f,        // staggered so they don't fall together
+                    topY + i * 0.8f,
                     0f);
                 GameObject f = Instantiate(fruitPrefab, pos, Quaternion.identity);
                     f.SetActive(true);

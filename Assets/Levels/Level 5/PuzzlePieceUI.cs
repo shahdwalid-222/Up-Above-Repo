@@ -16,13 +16,11 @@ public class PuzzlePieceUI : MonoBehaviour, IBeginDragHandler, IDragHandler, IEn
     private Canvas canvas;
     private PuzzleBoard board;
     private bool initialized = false;
-    // Start is called before the first frame update
     void Start()
     {
         
     }
 
-    // Update is called once per frame
     void Update()
     {
         
@@ -41,7 +39,7 @@ public class PuzzlePieceUI : MonoBehaviour, IBeginDragHandler, IDragHandler, IEn
     {
         if (locked) return;
         if (canvas == null) canvas = GetComponentInParent<Canvas>();
-        transform.SetAsLastSibling();   // draw the dragged piece on top
+        transform.SetAsLastSibling();
     }
 
     public void OnDrag(PointerEventData eventData)

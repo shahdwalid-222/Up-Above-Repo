@@ -4,26 +4,24 @@ using UnityEngine;
 
 public class HouseControllerL1 : MonoBehaviour
 {
-    public float moveSpeed = 5f;  // normal flying speed
-    public float slowSpeed = 1.5f; // speed while the house is wobbling
+    public float moveSpeed = 5f;
+    public float slowSpeed = 1.5f;
 
-    public KeyCode L; // left movement button
-    public KeyCode R; // right movement button
-    public KeyCode U; // up movement button
-    public KeyCode D; // down movement button
+    public KeyCode L;
+    public KeyCode R;
+    public KeyCode U;
+    public KeyCode D;
 
-    public bool canMove = true; // false while Russell is talking
+    public bool canMove = true;
 
-    // Wobble = a bird hit the house body (same timer idea as immunity in Lab 6)
     public bool isWobbling = false;
     public float wobbleTime = 0f;
     public float wobbleDuration = 1.5f;
 
-    // Storm (Scene 2 only): tick stormMode in the Inspector
     public bool stormMode = false;
-    public float acceleration = 4f;       // small = heavy: the house speeds up and slows down slowly
-    public float sinkSpeed = 0.8f;        // the house slowly sinks unless you hold Up
-    public float stormWobbleDelay = 6f;   // the storm makes the house wobble every few seconds
+    public float acceleration = 4f;
+    public float sinkSpeed = 0.8f;
+    public float stormWobbleDelay = 6f;
     private float stormTime = 0f;
 
     private Rigidbody2D rb;
@@ -33,7 +31,7 @@ public class HouseControllerL1 : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
-        rb.gravityScale = 0f; // the house floats, so no gravity
+        rb.gravityScale = 0f;
     }
 
     void Update()
@@ -42,7 +40,7 @@ public class HouseControllerL1 : MonoBehaviour
 
         if (isWobbling == true)
         {
-            speed = slowSpeed; // very slow movement
+            speed = slowSpeed;
             wobbleTime = wobbleTime + Time.deltaTime;
             if (wobbleTime >= wobbleDuration)
             {
@@ -75,14 +73,12 @@ public class HouseControllerL1 : MonoBehaviour
             }
         }
 
-        // Hard controls: while wobbling the keys work the opposite way
         if (isWobbling == true)
         {
             moveX = -moveX;
             moveY = -moveY;
         }
 
-        // remember the key direction for the animations (before the storm changes it)
         float animX = moveX;
         float animY = moveY;
 
@@ -90,9 +86,8 @@ public class HouseControllerL1 : MonoBehaviour
         {
             if (canMove == true)
             {
-                moveY = moveY - sinkSpeed; // heavy house sinks
+                moveY = moveY - sinkSpeed;
 
-                // storm wobble every few seconds (timer like Lab 6)
                 stormTime = stormTime + Time.deltaTime;
                 if (stormTime >= stormWobbleDelay)
                 {
@@ -101,7 +96,6 @@ public class HouseControllerL1 : MonoBehaviour
                 }
             }
 
-            // Heavy: move the speed slowly towards the wanted speed (MoveTowards from Lab 5)
             float newX = Mathf.MoveTowards(rb.velocity.x, moveX, acceleration * Time.deltaTime);
             float newY = Mathf.MoveTowards(rb.velocity.y, moveY, acceleration * Time.deltaTime);
             rb.velocity = new Vector2(newX, newY);
@@ -111,12 +105,10 @@ public class HouseControllerL1 : MonoBehaviour
             rb.velocity = new Vector2(moveX, moveY);
         }
 
-        // The Animator switches HI / HR / HL / HU / HD when these go past 0.5 or -0.5
         anim.SetFloat("MoveX", animX);
         anim.SetFloat("MoveY", animY);
     }
 
-    // Called by a bird when it hits the house body
     public void StartWobble()
     {
         isWobbling = true;

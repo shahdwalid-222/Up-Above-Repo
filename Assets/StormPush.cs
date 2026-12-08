@@ -4,19 +4,18 @@ using UnityEngine;
 
 public class StormPush : EnemyController4
 {
-    public Transform player; // Reference to Carl's Transform (assign Carl in the Inspector)
-    public float pushForce = 3f; // Push strength (keep below Carl's speed of 7 so he can still move)
+    public Transform player;
+    public float pushForce = 3f;
 
     [Header("Storm Offset & Limits")]
-    public float followOffset = 1.8f; // Distance behind Carl so the storm stays a step behind instead of on top
-    public Transform leftWall;          // Assign left wall (e.g., Wall or Wall (2))
-    public Transform rightWall;         // Assign right wall (e.g., Wall or Wall (2))
+    public float followOffset = 1.8f;
+    public Transform leftWall;
+    public Transform rightWall;
 
     void FixedUpdate()
     {
         if (player == null) return;
 
-        // Place target a step behind Carl based on which side the storm is on
         float sideSign = (transform.position.x <= player.position.x) ? 1f : -1f;
         float targetX = player.position.x - (sideSign * followOffset);
 
@@ -27,7 +26,6 @@ public class StormPush : EnemyController4
             targetX = Mathf.Clamp(targetX, minX, maxX);
         }
 
-        // Keep Y strictly constant so the storm never moves vertically even if Carl jumps
         Vector3 targetPos = new Vector3(targetX, transform.position.y, transform.position.z);
         Vector3 nextPos = Vector3.MoveTowards(transform.position, targetPos, maxSpeed * Time.deltaTime);
 
@@ -54,7 +52,6 @@ public class StormPush : EnemyController4
         }
     }
 
-    // Pushes Carl even when idle, and pushes opposite to his input when moving (no damage)
     void OnTriggerStay2D(Collider2D other)
     {
         if (other.tag == "Player")
@@ -64,12 +61,10 @@ public class StormPush : EnemyController4
 
             if (moveInput != 0f)
             {
-                // Push opposite to the movement direction Carl is pressing
                 pushDirX = -Mathf.Sign(moveInput);
             }
             else
             {
-                // If Carl is standing still, push him away from the storm center horizontally
                 pushDirX = (other.transform.position.x >= transform.position.x) ? 1f : -1f;
             }
 

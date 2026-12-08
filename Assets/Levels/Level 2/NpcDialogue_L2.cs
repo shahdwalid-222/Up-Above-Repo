@@ -21,7 +21,6 @@ public class NpcDialogue_L2 : MonoBehaviour
             dialogueManager.SetSentences(dialogue);
             dialogueManager.StartCoroutine(dialogueManager.TypeDialogue());
             
-            // Destroy the collider so the dialogue doesn't re-trigger
             Destroy(GetComponent<BoxCollider2D>(), 0.1f);
         }
     }

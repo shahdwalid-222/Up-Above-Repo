@@ -7,7 +7,6 @@ public class CFLevel3: MonoBehaviour
     public Transform Target;
     public float Cameraspeed;
 
-    // Limits that stop the camera from showing the game edges
     public float minX, maxX;
     public float minY, maxY;
 

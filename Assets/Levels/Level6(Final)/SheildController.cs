@@ -10,13 +10,11 @@ public class SheildController : MonoBehaviour
     void Awake(){
         anim = GetComponent<Animator>();
     }
-    // Start is called before the first frame update
     void Start()
     {
         
     }
 
-    // Update is called once per frame
     void Update()
     {
         
@@ -33,7 +31,6 @@ public class SheildController : MonoBehaviour
 
             anim.SetTrigger("Defend");
 
-            // gameObject.SetActive(false);
         }
     }
 

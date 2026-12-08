@@ -27,7 +27,6 @@ public class LevelManagerLvL6 : MonoBehaviour
     public AudioClip explorationMusic;
     public AudioClip bossMusic;
     
-    // Start is called before the first frame update
     void Start()
     {
         if (checkpointNumber > 0){
@@ -41,10 +40,8 @@ public class LevelManagerLvL6 : MonoBehaviour
         bgMusic.Play();
     }
 
-    // Update is called once per frame
     void Update()
     {
-        // Press P to skip Russell's letter (same as Level 1's dialogue skip)
         if (isTalking && Input.GetKeyDown(KeyCode.P)){
             ContinueGame();
         }
@@ -134,8 +131,8 @@ public class LevelManagerLvL6 : MonoBehaviour
         Invoke("ShowLevelCompleted", 2f);
     }
 
-    public int nextScene = 15;      // last level: Next plays the Final Cutscene (then the End Screen)
-    public int completedScene = 4; // Level Completed screen
+    public int nextScene = 15;
+    public int completedScene = 4;
 
     void ShowLevelCompleted(){
         NavigationControllerL1.nextLevel = nextScene;
@@ -146,7 +143,6 @@ public class LevelManagerLvL6 : MonoBehaviour
         StopGameplay();
         Debug.Log("Defeat");
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
-        // SceneManager.LoadScene("GameOver");
     }
 
     public void RespawnPlayer(){

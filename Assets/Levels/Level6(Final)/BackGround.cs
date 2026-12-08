@@ -13,7 +13,6 @@ public class BackGround : MonoBehaviour
     private Vector3 startPosition;
     private Vector3 cameraStartPosition;
     
-    // Start is called before the first frame update
     void Start()
     {
         startPosition = transform.localPosition;
@@ -21,7 +20,6 @@ public class BackGround : MonoBehaviour
         cameraStartPosition = cam.position;
     }
 
-    // Update is called once per frame
     void Update()
     {
         

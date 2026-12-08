@@ -7,13 +7,11 @@ public class CheckPoint61 : MonoBehaviour
 
     public LevelManagerLvL6 levelManager;
 
-    // Start is called before the first frame update
     void Start()
     {
         
     }
 
-    // Update is called once per frame
     void Update()
     {
         

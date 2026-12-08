@@ -2,16 +2,14 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-// Lab 5 Checkpoint + Lab 9 NPC dialogue.
-// Only the FIRST checkpoint has Russell's dialogue (tick isFirstCheckpoint on it).
 public class CheckpointL1 : MonoBehaviour
 {
     public bool isFirstCheckpoint = false;
     public DialogueManagerL1 dialogueManager;
-    public GameObject pressLText; // "Press L to hear Russell again"
+    public GameObject pressLText;
 
-    private bool taken = false;        // has the house already taken this checkpoint?
-    private bool playerInside = false; // is the house inside the checkpoint right now?
+    private bool taken = false;
+    private bool playerInside = false;
     private Animator anim;
 
     void Start()
@@ -41,7 +39,7 @@ public class CheckpointL1 : MonoBehaviour
             if (taken == false)
             {
                 taken = true;
-                anim.SetBool("Taken", true); // the checkpoint starts glowing
+                anim.SetBool("Taken", true);
                 if (isFirstCheckpoint == true)
                 {
                     RussellTalks();
@@ -49,7 +47,7 @@ public class CheckpointL1 : MonoBehaviour
             }
             else if (isFirstCheckpoint == true)
             {
-                pressLText.SetActive(true); // came back in: offer to replay
+                pressLText.SetActive(true);
             }
         }
     }

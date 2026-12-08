@@ -25,14 +25,12 @@ public class PuzzleManager : MonoBehaviour
         instance = this;
         collected = new bool[totalPieces];
     }
-    // Start is called before the first frame update
     void Start()
     {
         if (puzzlePanel != null) puzzlePanel.SetActive(false);
         if (messageText != null) messageText.text = "";
         if (messagePanel != null) messagePanel.SetActive(false);
 
-        // hide all pieces in the panel until they are collected
         foreach (GameObject p in panelPieces)
         {
             if (p != null) p.SetActive(false);
@@ -60,7 +58,6 @@ public class PuzzleManager : MonoBehaviour
         if (messageText != null) messageText.text = "";
         if (messagePanel != null) messagePanel.SetActive(false);
 
-        // show the 5 pieces inside the panel
         foreach (GameObject p in panelPieces)
         {
             if (p != null) p.SetActive(true);
@@ -93,7 +90,6 @@ public class PuzzleManager : MonoBehaviour
         counterText.text = count + "/" + totalPieces;
 }
 
-    // Update is called once per frame
     void Update()
     {
         

@@ -65,12 +65,11 @@ public class PuzzleBoard : MonoBehaviour
         }
     }
 
-    public int nextScene = 14;     // Level 5 to 6 cutscene in Build Settings (then Level6)
-    public int completedScene = 4; // Level Completed screen
+    public int nextScene = 14;
+    public int completedScene = 4;
 
     void LoadNext()
     {
-        // puzzle solved: Level 5 is complete
         NavigationControllerL1.nextLevel = nextScene;
         SceneManager.LoadScene(completedScene);
     }
@@ -81,7 +80,6 @@ public class PuzzleBoard : MonoBehaviour
     }
 
 
-    // Update is called once per frame
     void Update()
     {
         

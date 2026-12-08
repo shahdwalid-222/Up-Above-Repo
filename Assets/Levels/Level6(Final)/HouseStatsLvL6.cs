@@ -11,13 +11,11 @@ public class HouseStatsLvL6 : MonoBehaviour
     private HouseControllerLvL6 houseController;
     public TextMeshProUGUI ballonsUI,shieldUI;
 
-    // Start is called before the first frame update
     void Start()
     {
         houseController = GetComponent<HouseControllerLvL6>();
     }
 
-    // Update is called once per frame
     void Update()
     {
         shieldUI.text = "" + shields;

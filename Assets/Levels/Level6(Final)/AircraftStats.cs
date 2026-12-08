@@ -11,14 +11,12 @@ public class AircraftStats : MonoBehaviour
     public int health,maxHealth= 5;
     public bool deathStarted = false;
     public Image Healtbar;
-    // Start is called before the first frame update
     void Start()
     {
         anim = GetComponent<Animator>();
         health = maxHealth;
     }
 
-    // Update is called once per frame
     void Update()
     {
         Healtbar.fillAmount = (float)health / maxHealth ;

@@ -17,8 +17,8 @@ public class BallCollecter : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            sr.sprite = ballcollected; // Change the ball sprite
-            Destroy(gameObject, 0.2f); // Wait a fraction of a second and then destroy the ball
+            sr.sprite = ballcollected;
+            Destroy(gameObject, 0.2f);
         }
             if(other.tag == "Player")
         {

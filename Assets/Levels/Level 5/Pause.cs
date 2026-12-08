@@ -11,14 +11,12 @@ public class Pause : MonoBehaviour
     public string quitSceneName = "";  
     private bool isPaused = false;
     private bool isMuted = false; 
-    // Start is called before the first frame update
     void Start()
     {
         Time.timeScale = 1f;
         if (pausePanel != null) pausePanel.SetActive(false);
     }
 
-    // Update is called once per frame
     void Update()
     {
        if (Input.GetKeyDown(KeyCode.Escape))
@@ -31,20 +29,20 @@ public class Pause : MonoBehaviour
     public void PauseGame()
     {
         isPaused = true;
-        Time.timeScale = 0f;                 // freezes the game
+        Time.timeScale = 0f;
         if (pausePanel != null) pausePanel.SetActive(true);
     }
 
     public void Resume()
     {
         isPaused = false;
-        Time.timeScale = 1f;                 // game runs again
+        Time.timeScale = 1f;
         if (pausePanel != null) pausePanel.SetActive(false);
     }
 
     public void Quit()
     {
-        Time.timeScale = 1f;                 // always reset before leaving
+        Time.timeScale = 1f;
 
         if (!string.IsNullOrEmpty(quitSceneName))
         {
@@ -60,7 +58,6 @@ public class Pause : MonoBehaviour
         }
     }
 
-    // Mute button (click again to unmute)
     public void ToggleMute()
     {
         isMuted = !isMuted;

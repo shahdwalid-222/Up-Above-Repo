@@ -5,15 +5,14 @@ using TMPro;
 
 public class DialogueManager : MonoBehaviour
 {
-    public TextMeshProUGUI textDisplay; //a special variable that holds the TextMeshPro - Text for manipulation
-    private string[] dialogueSentences; //an array that stores all the sentences to be displayed
-    private int index = 0; //a variable that signifies which sentence is being printed or to be printed
-    public float typingSpeed; //a variable to control the speed of the typewriter effect
-    public GameObject continueButton; //a variable that holds the OK button
-    public GameObject dialogueBox; //a variable that holds the panel (dialogue box)
-    public Rigidbody2D playerRB; //a variable that holds the player's/character's Rigidbody2D component
+    public TextMeshProUGUI textDisplay;
+    private string[] dialogueSentences;
+    private int index = 0;
+    public float typingSpeed;
+    public GameObject continueButton;
+    public GameObject dialogueBox;
+    public Rigidbody2D playerRB;
 
-    // Start is called before the first frame update
     void Start()
     {
         dialogueBox.SetActive(false);
@@ -31,31 +30,30 @@ public class DialogueManager : MonoBehaviour
         continueButton.SetActive(false);
         dialogueBox.SetActive(true);
         isTalking = true;
-        playerRB.constraints = RigidbodyConstraints2D.FreezePositionX | RigidbodyConstraints2D.FreezePositionY; //Freezing the player in place
+        playerRB.constraints = RigidbodyConstraints2D.FreezePositionX | RigidbodyConstraints2D.FreezePositionY;
 
-        foreach (char letter in dialogueSentences[index].ToCharArray()) //converting the sentence to an array of chars to loop on each char
+        foreach (char letter in dialogueSentences[index].ToCharArray())
         {
-            textDisplay.text += letter; //adding each char to the displayed text
-            yield return new WaitForSeconds(typingSpeed); //special type of return is used with the IEnumerator and StartCoroutine() function
-            //to pause the execution of function (TypeDialogue) for the specified (typingSpeed) amount of seconds, then the function (TypeDialogue) continues its execution
+            textDisplay.text += letter;
+            yield return new WaitForSeconds(typingSpeed);
 
-            if (textDisplay.text == dialogueSentences[index]) //checks if the whole sentence has been printed to enable the ok button
+            if (textDisplay.text == dialogueSentences[index])
             {
                 continueButton.SetActive(true);
             }
         }
     }
 
-    public void NextSentence() //this function, if able, is used to increment the index which in turn moves the dialogue to the next sentence
+    public void NextSentence()
 {
     Debug.Log("Inside NextSentence");
-    continueButton.SetActive(false); //disables the continue button to avoid bugs
+    continueButton.SetActive(false);
 
-    if (index < dialogueSentences.Length - 1) //if there are more sentences then
+    if (index < dialogueSentences.Length - 1)
     {
-        index++; //move to the next sentence
-        textDisplay.text = ""; //clear the displayed text
-        StartCoroutine(TypeDialogue()); //start the coroutine again to display the new sentence
+        index++;
+        textDisplay.text = "";
+        StartCoroutine(TypeDialogue());
     }
     else
     {
@@ -63,7 +61,6 @@ public class DialogueManager : MonoBehaviour
     }
 }
 
-    // Skip: stop typing and close the dialogue straight away (same as Level 1)
     public void SkipDialogue()
     {
         StopAllCoroutines();
@@ -72,23 +69,20 @@ public class DialogueManager : MonoBehaviour
 
     public void EndDialogue()
     {
-        //this section gets executed when all sentences have been displayed
         isTalking = false;
-        textDisplay.text = ""; //clear the displayed text
-        continueButton.SetActive(false); //disable the continue button
-        dialogueBox.SetActive(false); //disable the dialogue box
-        this.dialogueSentences = null; //clear the sentences array
-        index = 0; //reset the index
-        playerRB.constraints = RigidbodyConstraints2D.None; //unfreeze the player
-        playerRB.constraints = RigidbodyConstraints2D.FreezeRotation; //freeze the player's rotation as it was before
+        textDisplay.text = "";
+        continueButton.SetActive(false);
+        dialogueBox.SetActive(false);
+        this.dialogueSentences = null;
+        index = 0;
+        playerRB.constraints = RigidbodyConstraints2D.None;
+        playerRB.constraints = RigidbodyConstraints2D.FreezeRotation;
     }
 
     public bool isTalking = false;
 
-    // Update is called once per frame
     void Update()
     {
-        // Press P to skip the dialogue (same as Level 1)
         if (isTalking == true && Input.GetKeyDown(KeyCode.P))
         {
             SkipDialogue();

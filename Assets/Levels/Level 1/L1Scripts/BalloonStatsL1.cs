@@ -5,17 +5,15 @@ using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 using TMPro;
 
-// Like PlayerStats from Labs 6 and 8: the balloons are the house's health
 public class BalloonStatsL1 : MonoBehaviour
 {
-    public int balloons = 10;     // current balloons (health)
-    public int maxBalloons = 10;  // the counter can never go above this
-    public int lives = 3;         // how many times we can go back to a checkpoint
-    public int gameOverScene = 2; // scene number of L1GameOver in Build Settings
+    public int balloons = 10;
+    public int maxBalloons = 10;
+    public int lives = 3;
+    public int gameOverScene = 2;
 
-    public TextMeshProUGUI balloonUI; // the number on the balloon counter
+    public TextMeshProUGUI balloonUI;
 
-    // Flash the counter red when balloons are low
     public int lowBalloons = 3;
     public float flickerTime = 0f;
     public float flickerDuration = 0.25f;
@@ -49,7 +47,6 @@ public class BalloonStatsL1 : MonoBehaviour
         }
     }
 
-    // Called by a bird that pops the balloons
     public void LoseBalloon(int damage)
     {
         balloons = balloons - damage;
@@ -60,17 +57,16 @@ public class BalloonStatsL1 : MonoBehaviour
         if (lives > 0 && balloons == 0)
         {
             FindObjectOfType<LevelManagerL1>().RespawnPlayer();
-            balloons = maxBalloons; // counter goes back to 10
+            balloons = maxBalloons;
             lives--;
             Debug.Log("Respawns left: " + lives);
         }
         else if (lives == 0 && balloons == 0)
         {
-            SceneManager.LoadScene(gameOverScene); // 4th time = Game Over
+            SceneManager.LoadScene(gameOverScene);
         }
     }
 
-    // Called by a collectible balloon bunch
     public void AddBalloon()
     {
         if (balloons < maxBalloons)

@@ -4,23 +4,17 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using TMPro;
 
-// Pause menu for Level 1: the pause button (top right) opens a menu with Resume, Quit and Mute.
-// Put this on the Canvas, like the NavigationController in Lab 8.
-// Not in the labs:
-//  - Time.timeScale: 0 freezes the game (physics, Time.deltaTime, WaitForSeconds), 1 is normal speed
-//  - AudioListener.volume: the volume of ALL sounds in the game, 0 = silent, 1 = normal.
-//    It stays the same when a new scene loads, so the game stays muted until you unmute it.
 public class PauseMenuL1 : MonoBehaviour
 {
-    public GameObject pauseMenu;    // the dark panel with the three buttons
-    public GameObject pauseButton;  // the round pause button in the top right corner
-    public TextMeshProUGUI muteText; // the text on the Mute button ("Mute" or "Unmute")
-    public int introScene = 0;      // scene number of the Intro screen in Build Settings
+    public GameObject pauseMenu;
+    public GameObject pauseButton;
+    public TextMeshProUGUI muteText;
+    public int introScene = 0;
 
     void Start()
     {
         pauseMenu.SetActive(false);
-        Time.timeScale = 1f; // make sure the game is not frozen when the level starts
+        Time.timeScale = 1f;
         UpdateMuteText();
     }
 
@@ -28,19 +22,19 @@ public class PauseMenuL1 : MonoBehaviour
     {
         pauseMenu.SetActive(true);
         pauseButton.SetActive(false);
-        Time.timeScale = 0f; // freeze the game
+        Time.timeScale = 0f;
     }
 
     public void ResumeGame()
     {
         pauseMenu.SetActive(false);
         pauseButton.SetActive(true);
-        Time.timeScale = 1f; // back to normal speed
+        Time.timeScale = 1f;
     }
 
     public void QuitToIntro()
     {
-        Time.timeScale = 1f; // unfreeze first, or the next scene would start frozen
+        Time.timeScale = 1f;
         SceneManager.LoadScene(introScene);
     }
 
@@ -48,11 +42,11 @@ public class PauseMenuL1 : MonoBehaviour
     {
         if (AudioListener.volume == 0f)
         {
-            AudioListener.volume = 1f; // sound on
+            AudioListener.volume = 1f;
         }
         else
         {
-            AudioListener.volume = 0f; // sound off
+            AudioListener.volume = 0f;
         }
         UpdateMuteText();
     }

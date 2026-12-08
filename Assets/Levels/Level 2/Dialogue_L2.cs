@@ -32,7 +32,7 @@ public class Dialogue_L2 : MonoBehaviour
         isTalking = true;
         playerRB.constraints = RigidbodyConstraints2D.FreezePositionX | RigidbodyConstraints2D.FreezePositionY;
 
-        textDisplay.text = ""; // Clear previous text
+        textDisplay.text = "";
         foreach (char letter in dialogueSentences[index].ToCharArray())
         {
             textDisplay.text += letter;
@@ -44,14 +44,12 @@ public class Dialogue_L2 : MonoBehaviour
 
     void Update()
     {
-        // Press P to skip the dialogue (same as Level 1)
         if (isTalking == true && Input.GetKeyDown(KeyCode.P))
         {
             SkipDialogue();
             return;
         }
 
-        // Enable continue button once the current sentence is fully typed out
         if (dialogueSentences != null && index < dialogueSentences.Length)
         {
             if (textDisplay.text == dialogueSentences[index])
@@ -76,7 +74,6 @@ public class Dialogue_L2 : MonoBehaviour
         }
     }
 
-    // Skip: stop typing and close the dialogue straight away
     public void SkipDialogue()
     {
         StopAllCoroutines();

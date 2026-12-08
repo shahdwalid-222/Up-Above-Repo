@@ -7,7 +7,6 @@ public class Flybird : EnemyControl
     public float waveHeight = 1f;   
     public float waveSpeed = 2f; 
     private Rigidbody2D rb;
-    // Start is called before the first frame update
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -25,7 +24,6 @@ public class Flybird : EnemyControl
         rb.velocity = new Vector2(dirX * maxSpeed, velY);
     }
 
-    // Update is called once per frame
     void Update()
     {
         

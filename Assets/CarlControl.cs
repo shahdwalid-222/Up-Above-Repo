@@ -21,7 +21,6 @@ public class CarlControl : MonoBehaviour
     private bool hasThrownInCurrentAction = false;
 
 
-    // Start is called before the first frame update
     void Start()
     {
         anim = GetComponent<Animator>();
@@ -50,7 +49,6 @@ public class CarlControl : MonoBehaviour
      
 
 
-    // Update is called once per frame
     void Update()
     {
         if(Input.GetKeyDown(sb) && grounded){

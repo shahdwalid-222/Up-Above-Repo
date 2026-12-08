@@ -3,16 +3,13 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-// Invisible trigger at the end of a scene (like EntrytoLevel2 in Lab 7).
-// Scene 1: loads Scene 2 straight away.
-// Scene 2: Russell says we have to land, then the Level 1 Completed screen loads.
 public class LevelEndL1 : MonoBehaviour
 {
-    public int nextScene = 3;             // scene number in Build Settings
+    public int nextScene = 3;
     public bool russellTalksFirst = false;
     public DialogueManagerL1 dialogueManager;
 
-    private bool used = false; // only trigger once
+    private bool used = false;
 
     void OnTriggerEnter2D(Collider2D other)
     {
@@ -26,7 +23,7 @@ public class LevelEndL1 : MonoBehaviour
                                       "Russell: I can see the ground down there. We have to land!",
                                       "Russell: Hold on tight, we're going down!" };
 
-                dialogueManager.loadSceneAtEnd = true; // when the dialogue ends, go to nextScene
+                dialogueManager.loadSceneAtEnd = true;
                 dialogueManager.nextScene = nextScene;
                 dialogueManager.SetSentences(dialogue);
                 dialogueManager.StartCoroutine(dialogueManager.TypeDialogue());

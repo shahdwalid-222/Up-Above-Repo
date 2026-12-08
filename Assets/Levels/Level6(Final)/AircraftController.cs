@@ -14,14 +14,12 @@ public class AircraftController : MonoBehaviour
     private float attacktimer;
     private Vector2 velocity,approachTarget;
 
-    // Start is called before the first frame update
     void Start()
     {
         anim = GetComponent<Animator>();
         aircraftStats = GetComponent<AircraftStats>();
     }
 
-    // Update is called once per frame
     void Update()
     {
 

@@ -9,19 +9,16 @@ public class PuzzleGate : MonoBehaviour
     private SpriteRenderer sprite;
     private Collider2D[] cols;
     private bool opened = false;
-    // Start is called before the first frame update
     void Start()
     {
         sprite = GetComponent<SpriteRenderer>();
         cols = GetComponents<Collider2D>();
     }
 
-    // Update is called once per frame
     void Update()
     {
         if (!opened) return;
 
-        // fade the waterfall out
         if (sprite != null && sprite.color.a > 0f)
         {
             Color col = sprite.color;

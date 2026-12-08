@@ -9,13 +9,11 @@ public class CameraF : MonoBehaviour
 
     public float minX,maxX;
     public float minY,maxY;
-    // Start is called before the first frame update
     void Start()
     {
         
     }
 
-    // Update is called once per frame
     void Update()
     {
         

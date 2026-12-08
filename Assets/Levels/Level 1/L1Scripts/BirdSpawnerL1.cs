@@ -2,24 +2,21 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-// Like SpawnGhost from Lab 6: keeps creating birds on the right side of the screen.
-// Put this on an empty object that is a child of the camera, just right of the view.
 public class BirdSpawnerL1 : MonoBehaviour
 {
-    public Transform bird;       // the Bird prefab
-    public Transform spawnPoint; // where the birds appear
+    public Transform bird;
+    public Transform spawnPoint;
 
-    public float spawnDelay = 3f; // one bird every 3 seconds = about 15 birds in 45 seconds
+    public float spawnDelay = 3f;
     private float spawnTime = 0f;
 
-    public float minY = -4f; // lowest and highest height (from the spawn point)
+    public float minY = -4f;
     public float maxY = 4f;
 
     public DialogueManagerL1 dialogueManager;
 
     void Update()
     {
-        // No new birds while Russell is talking
         if (dialogueManager.isTalking == false)
         {
             spawnTime = spawnTime + Time.deltaTime;

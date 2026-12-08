@@ -20,7 +20,6 @@ public class HouseControllerLvL6 : MonoBehaviour
         public Image shieldDurationUI;
 
         public GameObject shield;
-    // Start is called before the first frame update
     void Start()
     {
         houseStats = GetComponent<HouseStatsLvL6>();
@@ -37,32 +36,26 @@ public class HouseControllerLvL6 : MonoBehaviour
             rb.velocity = Vector2.zero;
             }
     }
-    // Update is called once per frame
     void Update()
     {
         
         if(canControl){
-        // up
         if(Input.GetKey(W)){
             rb.velocity = new Vector2(rb.velocity.x,height);
         }
 
-        // left
         if(Input.GetKey(A)){
             rb.velocity = new Vector2(-speed,rb.velocity.y);
         }
 
-        // down
         if(Input.GetKey(S)){
             rb.velocity = new Vector2(rb.velocity.x,-height);
         }
 
-        // right
         if(Input.GetKey(D)){
             rb.velocity = new Vector2(speed,rb.velocity.y);
         }
 
-        // sheild ability
         if (Input.GetKeyDown(Sh)){
             if (houseStats.shields > 0 && !shield.activeSelf){
                     houseStats.shields--;
@@ -73,7 +66,6 @@ public class HouseControllerLvL6 : MonoBehaviour
             }
         }
 
-        // shield duration
         if (shield.activeSelf && shieldTimer < shieldDuration){
                 shieldTimer += Time.deltaTime;
                 if (shieldTimer >= shieldDuration){
@@ -81,7 +73,6 @@ public class HouseControllerLvL6 : MonoBehaviour
                 }
             }
     
-        // shield duration UI
         if (shield.activeSelf){
                 shieldDurationUI.fillAmount =
                 1 - (shieldTimer / shieldDuration);

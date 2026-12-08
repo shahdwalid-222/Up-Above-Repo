@@ -7,7 +7,7 @@ using UnityEngine.SceneManagement;
 
 public class DialogueManagerPREL3 : MonoBehaviour
 {
-    public int nextScene = 8; // Level 3 in Build Settings (loads when the intro dialogue ends)
+    public int nextScene = 8;
     public TextMeshProUGUI textDisplay;
     private string[] dialogueSentences;
     private int index = 0;
@@ -58,14 +58,13 @@ public class DialogueManagerPREL3 : MonoBehaviour
         }
         else
         {
-            SceneManager.LoadScene(nextScene); // intro dialogue finished: go to Level 3
+            SceneManager.LoadScene(nextScene);
         }
 
     }
 
     public bool isTalking = false;
 
-    // Press P to skip the dialogue (same as Level 1)
     void Update()
     {
         if (isTalking == true && Input.GetKeyDown(KeyCode.P))
@@ -74,7 +73,6 @@ public class DialogueManagerPREL3 : MonoBehaviour
         }
     }
 
-    // Skip: stop typing and do what the end of the dialogue does (go to Level 3)
     public void SkipDialogue()
     {
         StopAllCoroutines();

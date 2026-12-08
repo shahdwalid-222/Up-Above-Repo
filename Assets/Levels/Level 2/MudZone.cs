@@ -52,7 +52,6 @@ public class MudZone : MonoBehaviour
         {
             player = other.GetComponent<CarlControl>();
 
-            // Re-apply mud slowdown whenever touching the mud
             if (player != null && !isSlowed)
             {
                 originalSpeed = player.speed;
@@ -60,7 +59,6 @@ public class MudZone : MonoBehaviour
                 isSlowed = true;
             }
 
-            // Only start the 10s timer if this is a fresh entry (not a jump mid-pit)
             if (!inMud)
             {
                 inMud = true;
@@ -78,14 +76,12 @@ public class MudZone : MonoBehaviour
     {
         if (other.CompareTag("Player") && inMud)
         {
-            // Restore normal air/jump speed while in the air
             if (player != null && isSlowed)
             {
                 player.speed = originalSpeed;
                 isSlowed = false;
             }
 
-            // Only clear the timer if the player actually exited past the left or right edge
             if (mudCollider != null)
             {
                 float playerX = other.transform.position.x;

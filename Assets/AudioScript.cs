@@ -9,7 +9,6 @@
         public AudioSource sfxSource;
         public AudioClip MarriedLife;  
         public AudioClip Dogmusic;
-        // Start is called before the first frame update
         void Awake()
     {
         if(Instance == null){
@@ -25,7 +24,6 @@
         musicSource.Play();
         }
 
-        // Update is called once per frame
         void Update()
         {
             

@@ -4,10 +4,10 @@ using UnityEngine;
 
 public class BeePatrol : MonoBehaviour
 {
-    public Transform pointA;      // left end of the patrol
-    public Transform pointB;      // right end of the patrol
+    public Transform pointA;
+    public Transform pointB;
     public float maxSpeed = 2f;
-    public int damage = 1;        // 1 health = half a heart
+    public int damage = 1;
     private Transform target;
 
     void Start()
@@ -20,7 +20,6 @@ public class BeePatrol : MonoBehaviour
         transform.position = Vector3.MoveTowards(transform.position, target.position,
                                                  maxSpeed * Time.deltaTime);
 
-        // reached the end, so turn around
         if (Vector3.Distance(transform.position, target.position) < 0.1f)
         {
             if (target == pointB)

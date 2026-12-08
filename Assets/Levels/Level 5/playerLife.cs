@@ -18,7 +18,6 @@ public class playerLife : MonoBehaviour
     private bool isActive= false;
 
     public Image FullHeart; 
-    // Start is called before the first frame update
     void Start()
     {
         sr=GetComponent<SpriteRenderer>();
@@ -28,7 +27,6 @@ public class playerLife : MonoBehaviour
             FullHeart.fillAmount = health / 10f;
     }
 
-    // Update is called once per frame
     void Update()
     {
         if (isImmune)
@@ -84,7 +82,6 @@ public class playerLife : MonoBehaviour
 
             if (hearts > 0)
             {
-                // Lost a heart: respawn with full health
                 FindObjectOfType<LevelManager>().RespawnPlayer();
                 health = 10;
 

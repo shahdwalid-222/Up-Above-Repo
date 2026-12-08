@@ -4,7 +4,6 @@ using UnityEngine;
 
 public class walkEnemy : EnemyControl
 {
-    // Start is called before the first frame update
     void Start()
     {
         sr=GetComponent<SpriteRenderer>();
@@ -23,7 +22,6 @@ public class walkEnemy : EnemyControl
         }
     }
 
-    // Update is called once per frame
     void Update()
     {
         

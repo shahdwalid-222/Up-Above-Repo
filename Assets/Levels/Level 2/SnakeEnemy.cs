@@ -10,14 +10,12 @@ public class SnakeEnemy : MonoBehaviour
     private Animator anim;
     private SpriteRenderer sr;
 
-    // Start is called before the first frame update
     void Start()
     {
         anim = GetComponent<Animator>();
         sr = GetComponent<SpriteRenderer>();
     }
 
-    // Update is called once per frame
     void Update()
     {
         if (movingRight)
@@ -36,8 +34,6 @@ public class SnakeEnemy : MonoBehaviour
         {
             movingRight = !movingRight;
             
-            // Flips the sprite visually. 
-            // If it faces the wrong way, change '!movingRight' to 'movingRight'
             sr.flipX = !movingRight; 
         }
     }

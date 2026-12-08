@@ -6,8 +6,8 @@ using UnityEngine.SceneManagement;
 
 public class BlackDogBoss : MonoBehaviour
 {
-    public int nextScene = 11;     // Level 5 in Build Settings
-    public int completedScene = 4; // Level Completed screen
+    public int nextScene = 11;
+    public int completedScene = 4;
     public Transform player;
     public float moveSpeed = 2.5f;
     public float dashSpeed = 7f;
@@ -123,7 +123,7 @@ void Start()
                 anim.SetFloat("Speed", 0f);
                 anim.SetTrigger("Die");
             }
-            Invoke("BossDefeated", deathDestroyDelay); // after the death animation: Level 4 is complete
+            Invoke("BossDefeated", deathDestroyDelay);
         }
         else if (anim)
         {

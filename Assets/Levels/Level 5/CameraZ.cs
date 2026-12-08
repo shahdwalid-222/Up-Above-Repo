@@ -11,7 +11,6 @@ public class CameraZ : MonoBehaviour
    private float ScrollData; 
 
    public float ZoomSpeed = 3;
-    // Start is called before the first frame update
     void Start()
     {
         Cam = GetComponent<Camera>();
@@ -19,7 +18,6 @@ public class CameraZ : MonoBehaviour
        TargetZoom = Cam.orthographicSize;
     }
 
-    // Update is called once per frame
     void Update()
     {
         ScrollData=Input.GetAxis("Mouse ScrollWheel");

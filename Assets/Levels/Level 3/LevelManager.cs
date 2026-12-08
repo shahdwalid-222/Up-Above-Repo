@@ -4,8 +4,8 @@ using UnityEngine;
 
 public class LevelManager : MonoBehaviour
 {
-    public Checkpoint3 currentCheckpoint;    // set by Checkpoint3 (Level 3, Level 4)
-    public GameObject CurrentCheckpoint;     // set by CheckPoint2 (Level 2)
+    public Checkpoint3 currentCheckpoint;
+    public GameObject CurrentCheckpoint;
     private GameObject player;
     private Vector3 startPosition;
 
@@ -13,7 +13,7 @@ public class LevelManager : MonoBehaviour
     {
         CurrentCheckpoint = null;
         player = FindObjectOfType<PlayerStats>().gameObject;
-        startPosition = player.transform.position;   // used before any checkpoint
+        startPosition = player.transform.position;
     }
 
     public void RespawnPlayer()

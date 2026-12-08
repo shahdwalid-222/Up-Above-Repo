@@ -13,7 +13,6 @@ public class audiomanager : MonoBehaviour
     public AudioClip caveMusic; 
 
     public AudioClip[] variousSFX;
-    // Start is called before the first frame update
     void Awake()
     {
         if (Instance == null)
@@ -49,7 +48,6 @@ public void PlayrandomSFX(params AudioClip[] clips)
     int index =Random.Range(0,variousSFX.Length);
     sfxSource.PlayOneShot(variousSFX[index]);
 }
-    // Update is called once per frame
     void Update()
     {
         

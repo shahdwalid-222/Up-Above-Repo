@@ -10,14 +10,12 @@ public class WaveMovement : MonoBehaviour
 
     private Vector3 startPosition;
     private Quaternion startRotation;
-    // Start is called before the first frame update
     void Start()
     {
          startPosition = transform.localPosition;
          startRotation = transform.localRotation;
     }
 
-    // Update is called once per frame
     void Update()
     {
       float wave = Mathf.Sin(Time.time * speed);

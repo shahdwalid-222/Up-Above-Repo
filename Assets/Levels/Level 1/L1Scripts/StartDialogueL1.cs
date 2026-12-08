@@ -2,12 +2,10 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-// Russell talks as soon as the scene starts (same idea as NPCDialogue in Lab 9,
-// but started in Start() instead of OnTriggerEnter2D)
 public class StartDialogueL1 : MonoBehaviour
 {
     public DialogueManagerL1 dialogueManager;
-    public int sceneNumber = 1; // 1 = Scene 1 lines, 2 = Scene 2 (storm) lines
+    public int sceneNumber = 1;
 
     void Start()
     {

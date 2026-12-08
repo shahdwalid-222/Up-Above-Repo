@@ -9,7 +9,6 @@ public class CameraFollow : MonoBehaviour
         public float minX,maxX; 
         public float minY,maxY;
 
-    // Start is called before the first frame update
     void Start()
     {
        

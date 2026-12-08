@@ -18,7 +18,6 @@ public class jumpFish : EnemyControl
     private bool waiting = true;
     private bool hidden = false;
 
-    // Start is called before the first frame update
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -48,7 +47,6 @@ public class jumpFish : EnemyControl
         transform.rotation = Quaternion.identity;
     }
 
-    // Update is called once per frame
     void Update()
     {
         if (hidden)
@@ -77,7 +75,6 @@ public class jumpFish : EnemyControl
         }
         else if (transform.position.y <= startY && rb.velocity.y < 0f)
         {
-            // landed back in the water: stop and wait for the next jump
             transform.position = new Vector3(transform.position.x, startY, transform.position.z);
             rb.velocity = Vector2.zero;
             rb.gravityScale = 0f;
@@ -85,7 +82,6 @@ public class jumpFish : EnemyControl
             waiting = true;
         }
 
-        // point the fish along its movement (nose up while rising, down while falling)
         if (!waiting)
         {
             float angle = Mathf.Atan2(rb.velocity.y, 1f) * Mathf.Rad2Deg;

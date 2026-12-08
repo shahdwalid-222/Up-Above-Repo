@@ -7,8 +7,8 @@ using UnityEngine.SceneManagement;
 
 public class DialogueManager3 : MonoBehaviour
 {
-    public int nextScene = 9;      // Level 4 (Canyon) in Build Settings
-    public int completedScene = 4; // Level Completed screen
+    public int nextScene = 9;
+    public int completedScene = 4;
     public TextMeshProUGUI textDisplay;
     private string[] dialogueSentences;
     private int index = 0;
@@ -59,7 +59,6 @@ public class DialogueManager3 : MonoBehaviour
         }
         else
         {
-            // talk with Kevin finished: Level 3 is complete
             NavigationControllerL1.nextLevel = nextScene;
             SceneManager.LoadScene(completedScene);
         }
@@ -69,7 +68,6 @@ public class DialogueManager3 : MonoBehaviour
 
     public bool isTalking = false;
 
-    // Press P to skip the dialogue (same as Level 1)
     void Update()
     {
         if (isTalking == true && Input.GetKeyDown(KeyCode.P))
@@ -78,7 +76,6 @@ public class DialogueManager3 : MonoBehaviour
         }
     }
 
-    // Skip: stop typing and do what the end of the dialogue does (Level 3 complete)
     public void SkipDialogue()
     {
         StopAllCoroutines();

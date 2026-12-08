@@ -2,7 +2,6 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-// Lab 4 CameraZoom. The dialogue manager changes TargetZoom (zoom in while talking).
 public class CameraZoomL1 : MonoBehaviour
 {
     public Camera Cam;

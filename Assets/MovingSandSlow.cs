@@ -12,7 +12,6 @@ public class MovingSandSlow : MonoBehaviour
         {
             float moveInput = Input.GetAxisRaw("Horizontal");
 
-            // Only slow Carl while he is actively trying to move horizontally
             if (moveInput != 0f)
             {
                 float counterDirX = -Mathf.Sign(moveInput);

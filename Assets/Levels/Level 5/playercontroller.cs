@@ -30,7 +30,6 @@ public class playercontroller : MonoBehaviour
    public bool spriteFacesRight = true;
    private bool facingRight = true;
 
-    // Start is called before the first frame update
     void Start()
     {
          anim = GetComponent<Animator>();
@@ -38,7 +37,6 @@ public class playercontroller : MonoBehaviour
         facingRight = (transform.localScale.x > 0f) == spriteFacesRight;
     }
 
-    // Update is called once per frame
     void Update()
     {
         if (grounded && rb.velocity.y <= 0.01f)

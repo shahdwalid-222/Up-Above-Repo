@@ -2,7 +2,6 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-// Lab 4 CameraFollow, plus offsetX so the house stays on the LEFT of the screen
 public class CameraFollowL1 : MonoBehaviour
 {
     public Transform Target;
@@ -10,11 +9,9 @@ public class CameraFollowL1 : MonoBehaviour
     public float minX, maxX;
     public float minY, maxY;
 
-    public float offsetX = 7f;           // camera looks this far in front of the house
-    public bool centerOnTarget = false;  // true while Russell is talking
+    public float offsetX = 7f;
+    public bool centerOnTarget = false;
 
-    // Update (every frame) instead of FixedUpdate, so the camera moves smoothly with the house
-    // (the house Rigidbody2D has Interpolate turned on in the Inspector)
     void Update()
     {
         if (Target != null)

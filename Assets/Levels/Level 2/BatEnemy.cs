@@ -13,14 +13,12 @@ public class BatEnemy : MonoBehaviour
     private float startY;
     private SpriteRenderer sr;
 
-    // Start is called before the first frame update
     void Start()
     {
         startY = transform.position.y;
         sr = GetComponent<SpriteRenderer>();
     }
 
-    // Update is called once per frame
     void Update()
     {
         float moveX = (movingRight ? 1f : -1f) * speed * Time.deltaTime;

@@ -13,7 +13,6 @@ public class EnemyController : MonoBehaviour
         sr = GetComponent<SpriteRenderer>();
     }
 
-    // If true turn to false, if false turn to true
     public void Flip()
     {
         sr.flipX = !sr.flipX;

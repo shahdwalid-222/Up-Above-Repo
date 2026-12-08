@@ -2,15 +2,13 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-// Scene 2 storm: every 10 seconds a dark storm overlay covers the screen for 2 seconds
-// (SetActive from Lab 9 + the timer idea from Lab 6)
 public class VisionBlockerL1 : MonoBehaviour
 {
-    public GameObject blocker;          // the full-screen dark storm image on the Canvas
+    public GameObject blocker;
     public DialogueManagerL1 dialogueManager;
 
-    public float blockDelay = 10f;      // time between storms
-    public float blockDuration = 2f;    // how long the player can't see
+    public float blockDelay = 10f;
+    public float blockDuration = 2f;
     private float blockTime = 0f;
     private bool isBlocking = false;
 
@@ -21,7 +19,6 @@ public class VisionBlockerL1 : MonoBehaviour
 
     void Update()
     {
-        // No storm overlay while Russell is talking
         if (dialogueManager.isTalking == true)
         {
             blocker.SetActive(false);

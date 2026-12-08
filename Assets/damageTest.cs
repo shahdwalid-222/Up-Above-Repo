@@ -6,19 +6,16 @@ public class damageTest : MonoBehaviour
 {
     public AudioClip Damagesound;
 
-    // Start is called before the first frame update
     void Start()
     {
 
     }
 
-    // Update is called once per frame
     void Update()
     {
 
     }
 
-    // Trigger contact (used by Level 4)
     void OnTriggerEnter2D(Collider2D other)
     {
         if(other.tag == "Player"){
@@ -27,7 +24,6 @@ public class damageTest : MonoBehaviour
         }
     }
 
-    // Physical contact (used by Level 2)
     void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.CompareTag("Player"))

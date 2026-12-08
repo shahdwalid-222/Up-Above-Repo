@@ -9,14 +9,12 @@ public class EnemyController4 : MonoBehaviour
     public SpriteRenderer sr;
     public int health;
 
-    // Start is called before the first frame update
     void Start()
     {
         sr = GetComponent<SpriteRenderer>();
     }
     public void EnemyTakeDamage(int damage)
     {
-    // enemy taking damage from whatever ability
     health -= damage;
 
     if (health <= 0)
@@ -24,14 +22,12 @@ public class EnemyController4 : MonoBehaviour
         health = 0;
     }
 
-    // if enemy is dead
     if (health == 0)
     {
         Debug.Log("Enemy Finished");
         Destroy(gameObject);
     }
     }
-    // If true turn to false, if false turn to true
     public void Flip()
     {
         sr.flipX = !sr.flipX;

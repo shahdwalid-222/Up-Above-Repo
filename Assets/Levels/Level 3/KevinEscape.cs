@@ -4,11 +4,11 @@ using UnityEngine;
 
 public class KevinEscape : MonoBehaviour
 {
-    public Transform player;          // Carl
-    public Transform[] points;        // branch points, bottom to top
+    public Transform player;
+    public Transform[] points;
     public float moveSpeed = 5f;
     public float jumpHeight = 1f;
-    public float escapeDistance = 2f; // vertical distance that scares Kevin
+    public float escapeDistance = 2f;
 
     private Animator anim;
     private SpriteRenderer sr;

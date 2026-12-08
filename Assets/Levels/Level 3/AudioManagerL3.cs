@@ -17,7 +17,6 @@ public class AudioManagerL3 : MonoBehaviour
 
 
 
-    // Start is called before the first frame update
 
     void Start()
     {
@@ -58,7 +57,6 @@ public void PlayRandomSFX(params AudioClip[] clips)
     sfxSource.PlayOneShot(variousSFX[index]);
 }
 
-    // Update is called once per frame
 
  void Update()
     {

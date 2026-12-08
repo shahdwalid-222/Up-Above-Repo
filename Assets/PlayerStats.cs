@@ -12,27 +12,25 @@ public class PlayerStats : MonoBehaviour
     public float speed;
     private int health=10;
     private int hearts=5;
-    public static int score =0; //balloon score
-    public static int score1 =0; //balls score
+    public static int score =0;
+    public static int score1 =0;
     public Image FullHeart;
-    private float flickerTime =0f; //between sprite visibility toggles during immunity
-    private float flickerDuration =0.1f; //before toggling again to create the blinking
+    private float flickerTime =0f;
+    private float flickerDuration =0.1f;
     private SpriteRenderer sr; 
     public bool isImmune = false;
-    private float immunityTime =0f; //how long the player has been immune since getting hit.
-    private float immunityDuration = 1f; //duration of blinking before isImmune turning false 
+    private float immunityTime =0f;
+    private float immunityDuration = 1f;
     public TextMeshProUGUI BallonscoreUI,BallsscoreUI;
 
 
 
 
-    // Start is called before the first frame update
     void Start()
     {
         anim = GetComponent<Animator>();
         sr=GetComponent<SpriteRenderer>();
 
-        // from Level 3: find the health bar if it was not assigned in the Inspector
         if (FullHeart == null)
         {
             GameObject bar = GameObject.Find("GreenBar");
@@ -40,7 +38,6 @@ public class PlayerStats : MonoBehaviour
         }
     }
 
-    // Update is called once per frame
     void Update()
     {
          
@@ -109,8 +106,6 @@ public class PlayerStats : MonoBehaviour
         immunityTime=0f;
     }
 
-    // from Level 3 (used by DeadlyDrop3): falling costs 1 health and goes back to the checkpoint,
-    // following the same hearts / game over rules as TakeDamage
     public void FallDamage()
     {
         health = health-1;

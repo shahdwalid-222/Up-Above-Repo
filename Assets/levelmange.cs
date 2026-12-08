@@ -6,14 +6,12 @@ public class levelmange : MonoBehaviour
 {
     public GameObject CurrentCheckpoint;
     private Vector3 startPosition;
-    // Start is called before the first frame update
     void Start()
     {
        playercontroller p = FindObjectOfType<playercontroller>();
        if (p != null) startPosition = p.transform.position;
     }
 
-    // Update is called once per frame
     void Update()
     {
         
