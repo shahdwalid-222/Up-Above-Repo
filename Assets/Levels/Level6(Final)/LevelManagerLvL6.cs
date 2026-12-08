@@ -126,6 +126,15 @@ public class LevelManagerLvL6 : MonoBehaviour
         checkpointNumber = 0;
         savedShields = 0;
         Debug.Log("Victory");
+        Invoke("ShowLevelCompleted", 2f);
+    }
+
+    public int nextScene = 0;      // last level: Next goes back to the Intro screen
+    public int completedScene = 4; // Level Completed screen
+
+    void ShowLevelCompleted(){
+        NavigationControllerL1.nextLevel = nextScene;
+        SceneManager.LoadScene(completedScene);
     }
 
     void Defeat(){

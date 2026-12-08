@@ -3,9 +3,11 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class DialogueManagerPREL3 : MonoBehaviour
 {
+    public int nextScene = 8; // Level 3 in Build Settings (loads when the intro dialogue ends)
     public TextMeshProUGUI textDisplay;
     private string[] dialogueSentences;
     private int index = 0;
@@ -53,6 +55,10 @@ public class DialogueManagerPREL3 : MonoBehaviour
             textDisplay.text = "";
             StartCoroutine(TypeDialogue());
         }
-        
+        else
+        {
+            SceneManager.LoadScene(nextScene); // intro dialogue finished: go to Level 3
+        }
+
     }
 }

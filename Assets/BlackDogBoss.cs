@@ -2,9 +2,12 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class BlackDogBoss : MonoBehaviour
 {
+    public int nextScene = 11;     // Level 5 in Build Settings
+    public int completedScene = 4; // Level Completed screen
     public Transform player;
     public float moveSpeed = 2.5f;
     public float dashSpeed = 7f;
@@ -120,12 +123,18 @@ void Start()
                 anim.SetFloat("Speed", 0f);
                 anim.SetTrigger("Die");
             }
-            Destroy(gameObject, deathDestroyDelay);
+            Invoke("BossDefeated", deathDestroyDelay); // after the death animation: Level 4 is complete
         }
         else if (anim)
         {
             anim.SetTrigger("Damage");
         }
+    }
+
+    void BossDefeated()
+    {
+        NavigationControllerL1.nextLevel = nextScene;
+        SceneManager.LoadScene(completedScene);
     }
 
     void OnCollisionEnter2D(Collision2D col)

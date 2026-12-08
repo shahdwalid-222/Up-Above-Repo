@@ -3,9 +3,12 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class DialogueManager3 : MonoBehaviour
 {
+    public int nextScene = 9;      // Level 4 (Canyon) in Build Settings
+    public int completedScene = 4; // Level Completed screen
     public TextMeshProUGUI textDisplay;
     private string[] dialogueSentences;
     private int index = 0;
@@ -53,7 +56,13 @@ public class DialogueManager3 : MonoBehaviour
             textDisplay.text = "";
             StartCoroutine(TypeDialogue());
         }
-        
+        else
+        {
+            // talk with Kevin finished: Level 3 is complete
+            NavigationControllerL1.nextLevel = nextScene;
+            SceneManager.LoadScene(completedScene);
+        }
+
         
     }
 }

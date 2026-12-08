@@ -65,9 +65,14 @@ public class PuzzleBoard : MonoBehaviour
         }
     }
 
+    public int nextScene = 12;     // Level6 in Build Settings
+    public int completedScene = 4; // Level Completed screen
+
     void LoadNext()
     {
-        SceneManager.LoadScene("Level 6");
+        // puzzle solved: Level 5 is complete
+        NavigationControllerL1.nextLevel = nextScene;
+        SceneManager.LoadScene(completedScene);
     }
 
     void Start()
