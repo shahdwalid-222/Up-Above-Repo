@@ -32,4 +32,10 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/IntroVideo.unity
     guid: 76ce42e8653b44c5b66c2cde82dc40d4
+  - enabled: 1
+    path: Assets/Scenes/prescene level3.unity
+    guid: ce381b0e31a4dc74aa2e2e8f8a5a02b9
+  - enabled: 1
+    path: Assets/Scenes/Level 3.unity
+    guid: def5b76aab0d91b4f93f1676f170105a
   m_configObjects: {}

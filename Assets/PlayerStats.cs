@@ -31,6 +31,13 @@ public class PlayerStats : MonoBehaviour
     {
         anim = GetComponent<Animator>();
         sr=GetComponent<SpriteRenderer>();
+
+        // from Level 3: find the health bar if it was not assigned in the Inspector
+        if (FullHeart == null)
+        {
+            GameObject bar = GameObject.Find("GreenBar");
+            if (bar != null) FullHeart = bar.GetComponent<Image>();
+        }
     }
 
     // Update is called once per frame
@@ -101,8 +108,31 @@ public class PlayerStats : MonoBehaviour
         isImmune=true;
         immunityTime=0f;
     }
-    
-   
+
+    // from Level 3 (used by DeadlyDrop3): falling costs 1 health and goes back to the checkpoint,
+    // following the same hearts / game over rules as TakeDamage
+    public void FallDamage()
+    {
+        health = health-1;
+        if (health<0)
+            health=0;
+        FullHeart.fillAmount= this.health/10f;
+        if(hearts>0 && health==0)
+        {
+            health=2;
+            FullHeart.fillAmount= this.health/10f;
+            hearts--;
+        }
+        else if (hearts==0 && health==0)
+        {
+            Debug.Log("GameOver");
+            Destroy(this.gameObject);
+            return;
+        }
+        FindObjectOfType<LevelManager>().RespawnPlayer();
+        isImmune=true;
+        immunityTime=0f;
+    }
 
     public void EndDamage()
     {

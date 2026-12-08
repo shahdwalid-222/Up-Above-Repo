@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class Checkpoint : MonoBehaviour
+public class DialoguePREL3 : MonoBehaviour
 {
     // Start is called before the first frame update
     void Start()
@@ -14,10 +14,5 @@ public class Checkpoint : MonoBehaviour
     void Update()
     {
         
-    }
-    void OnTriggerEnter2D (Collider2D other)
-    {
-        if(other.tag=="Player")
-        FindObjectOfType<LevelManager>().CurrentCheckpoint=this.gameObject; 
     }
 }
