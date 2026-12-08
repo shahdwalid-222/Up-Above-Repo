@@ -1,0 +1,1355 @@
+fileFormatVersion: 2
+guid: ad2eae4ff28601c43a9e4d9181843f1c
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: L1Birds_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1005.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d1a62e0c3dfd7e48a0ca7876e54a71f
+      internalID: 1631673676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_1
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 1005.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5cc63ff48c57fd44bcb4a68dd348739
+      internalID: -685924271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_2
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1005.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e7d39620312bd3489a452316bf96b42
+      internalID: 1175429943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_3
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 1005.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d1bf9e919c2b164d8d1af4532b4742b
+      internalID: -1217542251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_4
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 1005.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d849de7706ad1c0409438a77e6971ee6
+      internalID: 713585935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_5
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 1005.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b268eeb05adba4347957cf3910852da3
+      internalID: 121352592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_6
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 1005.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fb89d3d1cc869145888c8497498e957
+      internalID: -2059481185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_7
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 1005.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 595095138a50389479f8f263f1856bca
+      internalID: -447602475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 838.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3497fafba79089f468821baa50f22476
+      internalID: -2032183178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_9
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 838.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85488bff2a78a0b4ead040ee7aaf283e
+      internalID: -299158229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_10
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 838.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab2b8dff0bf450543ab93824f045a543
+      internalID: 554585514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_11
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 838.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 543a6e859386ebe4caf591027a27c1d5
+      internalID: -1111421885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_12
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 838.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd1a496c3509c2548ba6af90fab4fde5
+      internalID: -931707017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_13
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 838.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ada75754547a2b043b2473727000aa64
+      internalID: 926698367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_14
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 838.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab5791e7927d63241b93bc0f7945e906
+      internalID: 1336972097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_15
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 838.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61411583d8758984b819fbef98763cb5
+      internalID: 72440517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 671.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c267fea8f99c9c499661c8f67f99db2
+      internalID: -249578630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_17
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 671.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82d4569d0a67d67489f57d7133d9a6c6
+      internalID: -1151671325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_18
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 671.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9f918afe97c6e24b83cc2dd9aa6d7e2
+      internalID: -814294381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_19
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 671.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d40bd86b124e964b9531a280b36d241
+      internalID: 1589486561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_20
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 671.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b083b016e144bd842930be7b17e454c4
+      internalID: -119640206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_21
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 671.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba27d84e64767604f83a33b14191fce6
+      internalID: -1106561658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_22
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 671.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d08a584db6da3da4f9fbbb947e55fe2d
+      internalID: -2145646490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_23
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 671.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6326a54c7f5a574aae30238eb81fb03
+      internalID: -1670207589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 504.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40b6139e9a1b6914eb659bd9e2b80585
+      internalID: 4766389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_25
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 504.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da688ae589a33eb46954956f566350ca
+      internalID: 2037576426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_26
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 504.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7aaf498bc4a790c4aabc07a061ae0e58
+      internalID: 1497743995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_27
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 504.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fa6e4b9f1dd8c749850f01e4cdd370e
+      internalID: -1083355204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_28
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 504.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ef813ce7570c8a4f983707216fa9b99
+      internalID: 1658307325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_29
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 504.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b9e8daa95fe85f43a151ab40e20c963
+      internalID: 1330585054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_30
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 504.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 329bb869f932372408ab59c4124cc274
+      internalID: -544579015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_31
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 504.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 365dca27bb88874409f5ed5a9f6f0e21
+      internalID: 189640469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 337.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8eaefc2a1be04c54baede2dffdf714d9
+      internalID: -1847459223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_33
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 337.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9762c62ebe7168e4cbe0ccba5f4060f9
+      internalID: -1712896457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_34
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 337.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc098883865d85a408a063171f6993e5
+      internalID: -642376667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_35
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 337.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06234f659b1e5124e80d44d36b08789b
+      internalID: 631709753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_36
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 337.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7be789a624a8bc24d8662ddc6f443edc
+      internalID: -2056878738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_37
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 337.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ce6028b3d8d08d4491341ea412b1402
+      internalID: 204300210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_38
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 337.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d007d08d1f8fce4a871728f92909916
+      internalID: 361760717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_39
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 337.4286
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dcdf44d87a3f0c4b8f3c6d728463278
+      internalID: 798951087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 170.42857
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7360fe83b329dc24d8b1210a77006221
+      internalID: -1033380882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_41
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 170.42857
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2f26c95666586e4eaf99e2dcc170877
+      internalID: -1785316928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_42
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 170.42857
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e6ca7891ae9c29469cc7553b3d1e66c
+      internalID: 1362916544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_43
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 170.42857
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98f528ed7263492459b0057bd9a717ce
+      internalID: 1124854190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_44
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 170.42857
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b32b0df331811d84ca1beb9c52411d77
+      internalID: -1675154507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_45
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 170.42857
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c7778b5eb582774985dc320597406db
+      internalID: -279911462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_46
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 170.42857
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d7d643f41ebe2d4cbe00442ded86893
+      internalID: -314295086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_47
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 170.42857
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16072f0720892824f99455ca01005b73
+      internalID: 105063068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3.4285736
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2410861c54d59644b0a82d1eccfbc8e
+      internalID: -1086722667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_49
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 3.4285736
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b7c3df4e3bf4814aa7cbb2621501c57
+      internalID: -1874815877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_50
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 3.4285736
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 433e3febce6fa6245af375a5cef3c2bc
+      internalID: 1936090309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_51
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 3.4285736
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fce9e73396d5b64880fb1526b4e2a97
+      internalID: 221152671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_52
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 3.4285736
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 620c0e886952bcd4ab54aad70b217a48
+      internalID: -669372022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_53
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 3.4285736
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a384a4c568fb97459a9855f16bd24fa
+      internalID: -944493851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_54
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 3.4285736
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6ebfb288b9714043a131c0ec1617d18
+      internalID: 1794673332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: L1Birds_55
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 3.4285736
+        width: 167.625
+        height: 167.57143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a4eb6bf177faec4393da9b97f7ec883
+      internalID: 1592842026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      L1Birds_43: 1124854190
+      L1Birds_48: -1086722667
+      L1Birds_31: 189640469
+      L1Birds_9: -299158229
+      L1Birds_12: -931707017
+      L1Birds_4: 713585935
+      L1Birds_34: -642376667
+      L1Birds_1: -685924271
+      L1Birds_3: -1217542251
+      L1Birds_28: 1658307325
+      L1Birds_46: -314295086
+      L1Birds_20: -119640206
+      L1Birds_53: -944493851
+      L1Birds_41: -1785316928
+      L1Birds_44: -1675154507
+      L1Birds_33: -1712896457
+      L1Birds_50: 1936090309
+      L1Birds_2: 1175429943
+      L1Birds_5: 121352592
+      L1Birds_40: -1033380882
+      L1Birds_24: 4766389
+      L1Birds_16: -249578630
+      L1Birds_38: 361760717
+      L1Birds_42: 1362916544
+      L1Birds_13: 926698367
+      L1Birds_51: 221152671
+      L1Birds_29: 1330585054
+      L1Birds_7: -447602475
+      L1Birds_18: -814294381
+      L1Birds_10: 554585514
+      L1Birds_22: -2145646490
+      L1Birds_47: 105063068
+      L1Birds_14: 1336972097
+      L1Birds_27: -1083355204
+      L1Birds_23: -1670207589
+      L1Birds_0: 1631673676
+      L1Birds_19: 1589486561
+      L1Birds_11: -1111421885
+      L1Birds_17: -1151671325
+      L1Birds_30: -544579015
+      L1Birds_39: 798951087
+      L1Birds_54: 1794673332
+      L1Birds_26: 1497743995
+      L1Birds_37: 204300210
+      L1Birds_6: -2059481185
+      L1Birds_15: 72440517
+      L1Birds_32: -1847459223
+      L1Birds_55: 1592842026
+      L1Birds_45: -279911462
+      L1Birds_49: -1874815877
+      L1Birds_25: 2037576426
+      L1Birds_21: -1106561658
+      L1Birds_8: -2032183178
+      L1Birds_36: -2056878738
+      L1Birds_35: 631709753
+      L1Birds_52: -669372022
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
