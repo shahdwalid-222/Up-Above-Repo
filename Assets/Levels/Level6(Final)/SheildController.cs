@@ -4,8 +4,7 @@ using UnityEngine;
 
 public class SheildController : MonoBehaviour
 {
-    private Animator anim;
-    public Transform Aircraft;
+    private Animator anim;  
     public float reflectSpeed;
 
     void Awake(){

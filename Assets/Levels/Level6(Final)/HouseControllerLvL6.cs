@@ -4,17 +4,18 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
-public class HouseController : MonoBehaviour
+public class HouseControllerLvL6 : MonoBehaviour
 {
 
         private Rigidbody2D rb;
-        private HouseStats houseStats;
+        private HouseStatsLvL6 houseStats;
 
         private Animator anim;
+        public Transform Aircraft;
 
-
+        public bool canControl = true,combatMode;
         public KeyCode W,A,S,D,Sh;
-        public float speed,height,shieldDuration;
+        public float speed,height,shieldDuration,minimumDistance = 6;
         private float shieldTimer;
         public Image shieldDurationUI;
 
@@ -22,15 +23,25 @@ public class HouseController : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        houseStats = FindObjectOfType<HouseStats>();
+        houseStats = GetComponent<HouseStatsLvL6>();
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
         shield.SetActive(false);
     }
 
+
+    public void SetControl(bool state){
+        canControl = state;
+
+        if (!canControl){
+            rb.velocity = Vector2.zero;
+            }
+    }
     // Update is called once per frame
     void Update()
     {
+        
+        if(canControl){
         // up
         if(Input.GetKey(W)){
             rb.velocity = new Vector2(rb.velocity.x,height);
@@ -60,6 +71,7 @@ public class HouseController : MonoBehaviour
                     shieldTimer = 0;
                 }
             }
+        }
 
         // shield duration
         if (shield.activeSelf && shieldTimer < shieldDuration){
@@ -80,5 +92,22 @@ public class HouseController : MonoBehaviour
         
         anim.SetFloat("MoveX",rb.velocity.x/speed);
         anim.SetFloat("MoveY",rb.velocity.y/height);
+    
+    }
+
+    void FixedUpdate(){
+        if (combatMode && Aircraft != null)
+        {
+            if (rb.position.x >= Aircraft.position.x - minimumDistance)
+            {
+                rb.position = new Vector2(
+                Aircraft.position.x - minimumDistance,
+                rb.position.y
+                );
+
+            if (rb.velocity.x > 0)
+                rb.velocity = new Vector2(0, rb.velocity.y);
+            }
+        }
     }
 }

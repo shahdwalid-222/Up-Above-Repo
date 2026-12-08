@@ -4,15 +4,17 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
-public class HouseStats : MonoBehaviour
+public class HouseStatsLvL6 : MonoBehaviour
 {
     public int balloons,shields;
+    public bool defeatStarted = false;
+    private HouseControllerLvL6 houseController;
     public TextMeshProUGUI ballonsUI,shieldUI;
 
     // Start is called before the first frame update
     void Start()
     {
-        
+        houseController = GetComponent<HouseControllerLvL6>();
     }
 
     // Update is called once per frame
@@ -20,15 +22,21 @@ public class HouseStats : MonoBehaviour
     {
         shieldUI.text = "" + shields;
         ballonsUI.text = "" + balloons;
-        if (balloons <= 0){
-            Destroy(gameObject);
+        if (balloons <= 0 && !defeatStarted){
+            balloons = 0;
+            defeatStarted = true;
+            houseController.canControl = false;
         }
     }
     void OnTriggerEnter2D(Collider2D other)
     {
+        if (defeatStarted)
+        return;
+
         if (other.tag == "Fireball"){
-            if (GetComponent<HouseController>().shield.activeInHierarchy == false){
-                balloons--;
+        GameObject shield = GetComponent<HouseControllerLvL6>().shield;
+            if (!shield.activeInHierarchy || !shield.GetComponent<Collider2D>().enabled){
+                balloons -= 2;
                 Destroy(other.gameObject);
             }
         }
