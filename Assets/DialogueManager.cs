@@ -30,6 +30,7 @@ public class DialogueManager : MonoBehaviour
         textDisplay.text = "";
         continueButton.SetActive(false);
         dialogueBox.SetActive(true);
+        isTalking = true;
         playerRB.constraints = RigidbodyConstraints2D.FreezePositionX | RigidbodyConstraints2D.FreezePositionY; //Freezing the player in place
 
         foreach (char letter in dialogueSentences[index].ToCharArray()) //converting the sentence to an array of chars to loop on each char
@@ -58,7 +59,21 @@ public class DialogueManager : MonoBehaviour
     }
     else
     {
+        EndDialogue();
+    }
+}
+
+    // Skip: stop typing and close the dialogue straight away (same as Level 1)
+    public void SkipDialogue()
+    {
+        StopAllCoroutines();
+        EndDialogue();
+    }
+
+    public void EndDialogue()
+    {
         //this section gets executed when all sentences have been displayed
+        isTalking = false;
         textDisplay.text = ""; //clear the displayed text
         continueButton.SetActive(false); //disable the continue button
         dialogueBox.SetActive(false); //disable the dialogue box
@@ -66,13 +81,17 @@ public class DialogueManager : MonoBehaviour
         index = 0; //reset the index
         playerRB.constraints = RigidbodyConstraints2D.None; //unfreeze the player
         playerRB.constraints = RigidbodyConstraints2D.FreezeRotation; //freeze the player's rotation as it was before
-    
     }
-}
+
+    public bool isTalking = false;
 
     // Update is called once per frame
     void Update()
     {
-
+        // Press P to skip the dialogue (same as Level 1)
+        if (isTalking == true && Input.GetKeyDown(KeyCode.P))
+        {
+            SkipDialogue();
+        }
     }
 }

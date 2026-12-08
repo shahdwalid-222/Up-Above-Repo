@@ -2525,8 +2525,8 @@ MonoBehaviour:
   moveSpeed: 15
   jumpHeight: 30
   Spacebar: 32
-  L: 276
-  R: 275
+  L: 97
+  R: 100
   crouchKey: 306
   groundCheck: {fileID: 346356644}
   groundCheckRadius: 0.4

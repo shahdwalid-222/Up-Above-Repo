@@ -29,8 +29,9 @@ public class Dialogue_L2 : MonoBehaviour
     public IEnumerator TypeDialogue()
     {
         dialogueBox.SetActive(true);
+        isTalking = true;
         playerRB.constraints = RigidbodyConstraints2D.FreezePositionX | RigidbodyConstraints2D.FreezePositionY;
-        
+
         textDisplay.text = ""; // Clear previous text
         foreach (char letter in dialogueSentences[index].ToCharArray())
         {
@@ -39,8 +40,17 @@ public class Dialogue_L2 : MonoBehaviour
         }
     }
 
+    public bool isTalking = false;
+
     void Update()
     {
+        // Press P to skip the dialogue (same as Level 1)
+        if (isTalking == true && Input.GetKeyDown(KeyCode.P))
+        {
+            SkipDialogue();
+            return;
+        }
+
         // Enable continue button once the current sentence is fully typed out
         if (dialogueSentences != null && index < dialogueSentences.Length)
         {
@@ -62,12 +72,26 @@ public class Dialogue_L2 : MonoBehaviour
         }
         else
         {
-            textDisplay.text = "";
-            dialogueBox.SetActive(false);
-            dialogueSentences = null;
-            index = 0;
-            playerRB.constraints = RigidbodyConstraints2D.None;
-            playerRB.constraints = RigidbodyConstraints2D.FreezeRotation;
+            EndDialogue();
         }
+    }
+
+    // Skip: stop typing and close the dialogue straight away
+    public void SkipDialogue()
+    {
+        StopAllCoroutines();
+        continueButton.SetActive(false);
+        EndDialogue();
+    }
+
+    public void EndDialogue()
+    {
+        textDisplay.text = "";
+        dialogueBox.SetActive(false);
+        dialogueSentences = null;
+        index = 0;
+        playerRB.constraints = RigidbodyConstraints2D.None;
+        playerRB.constraints = RigidbodyConstraints2D.FreezeRotation;
+        isTalking = false;
     }
 }

@@ -30,6 +30,7 @@ public class DialogueManagerPREL3 : MonoBehaviour
     public IEnumerator TypeDialogue()
     {
         dialogueBox.SetActive(true);
+        isTalking = true;
         playerRB.constraints = RigidbodyConstraints2D.FreezePositionX | RigidbodyConstraints2D.FreezePositionY;
 
         foreach (char letter in dialogueSentences[index].ToCharArray())
@@ -60,5 +61,24 @@ public class DialogueManagerPREL3 : MonoBehaviour
             SceneManager.LoadScene(nextScene); // intro dialogue finished: go to Level 3
         }
 
+    }
+
+    public bool isTalking = false;
+
+    // Press P to skip the dialogue (same as Level 1)
+    void Update()
+    {
+        if (isTalking == true && Input.GetKeyDown(KeyCode.P))
+        {
+            SkipDialogue();
+        }
+    }
+
+    // Skip: stop typing and do what the end of the dialogue does (go to Level 3)
+    public void SkipDialogue()
+    {
+        StopAllCoroutines();
+        isTalking = false;
+        SceneManager.LoadScene(nextScene);
     }
 }

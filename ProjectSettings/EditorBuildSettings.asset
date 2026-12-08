@@ -9,16 +9,16 @@ EditorBuildSettings:
     path: Assets/Scenes/Intro screen.unity
     guid: e00c329073060ed478edb92e41bee8c3
   - enabled: 1
-    path: Assets/Levels/Level 1/L1Scenes/Level1Scene1].unity
+    path: Assets/Scenes/Level1Scene1].unity
     guid: aa114ede8be6c3b45b4d27b1bc6df5d8
   - enabled: 1
-    path: Assets/Levels/Level 1/L1Scenes/L1GameOver.unity
+    path: Assets/Scenes/L1GameOver.unity
     guid: 031807dce0664857ab848790ef5dd94e
   - enabled: 1
-    path: Assets/Levels/Level 1/L1Scenes/Level1Scene2.unity
+    path: Assets/Scenes/Level1Scene2.unity
     guid: 3c6e9f1a4b7d4e2a9c5b8d1e2f3a4b6c
   - enabled: 1
-    path: Assets/Levels/Level 1/L1Scenes/L1Complete.unity
+    path: Assets/Scenes/L1Complete.unity
     guid: 9d2f4a6b8c1e4f3a7b5c9d0e1f2a3b4c
   - enabled: 1
     path: Assets/Scenes/IntroVideo.unity

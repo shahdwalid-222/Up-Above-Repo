@@ -149,8 +149,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08beb1d4c2fbd6c49a736ec24aacb643, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  R: 275
-  L: 276
+  R: 100
+  L: 97
   sb: 32
   roll: 114
   H: 104
