@@ -7,6 +7,8 @@ public class Fruit : MonoBehaviour
     public int damage = 1;
     public float lifeTime = 6f;
 
+    // Start is called before the first frame update
+
     void Start()
     {
         Destroy(gameObject, lifeTime);
@@ -20,4 +22,6 @@ public class Fruit : MonoBehaviour
             Destroy(gameObject);
         }
     }
+
+
 }

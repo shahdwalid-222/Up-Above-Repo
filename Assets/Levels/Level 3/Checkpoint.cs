@@ -4,18 +4,18 @@ using UnityEngine;
 
 public class Checkpoint : MonoBehaviour
 {
-    private LevelManager levelManager;
+    private LevelManager LevelManager;
 
     void Start()
     {
-        levelManager = FindObjectOfType<LevelManager>();
+        LevelManager = FindObjectOfType<LevelManager>();
     }
 
     void OnTriggerEnter2D(Collider2D other)
     {
         if (other.gameObject.tag == "Player")
         {
-            levelManager.currentCheckpoint = this;
+            LevelManager.currentCheckpoint = this;
         }
     }
 }
