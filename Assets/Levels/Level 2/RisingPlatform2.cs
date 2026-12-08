@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class RisingPlatform : MonoBehaviour
+public class RisingPlatform2 : MonoBehaviour
 {
     public Transform PointA;
     public Transform PointB;

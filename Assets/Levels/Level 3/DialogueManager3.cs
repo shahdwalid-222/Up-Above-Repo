@@ -4,7 +4,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
-public class DialogueManager : MonoBehaviour
+public class DialogueManager3 : MonoBehaviour
 {
     public TextMeshProUGUI textDisplay;
     private string[] dialogueSentences;

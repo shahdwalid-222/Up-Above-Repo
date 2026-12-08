@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class NPCDialogue : MonoBehaviour
 {
-    public DialogueManager dialogueManager; 
+    public DialogueManager3 dialogueManager; 
 
     void OnTriggerEnter2D(Collider2D other)
     {
