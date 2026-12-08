@@ -7,28 +7,49 @@ using TMPro;
 
 public class AircraftStats : MonoBehaviour
 {
-
-    public float health;
+    private Animator anim;
+    public int health,maxHealth= 5;
+    public bool deathStarted = false;
     public Image Healtbar;
     // Start is called before the first frame update
     void Start()
     {
-        health = 5f;
+        anim = GetComponent<Animator>();
+        health = maxHealth;
     }
 
     // Update is called once per frame
     void Update()
     {
-        Healtbar.fillAmount = health/5f;
-        if(health <= 0){
-            Destroy(gameObject);
+        Healtbar.fillAmount = (float)health / maxHealth ;
+    }
+
+    public void TakeDamage(int damage){
+        health -= damage;
+
+        if (health > 0)
+        {
+            GetComponent<AircraftController>().UpdateDifficulty();
+            anim.SetTrigger("Hit");
+        }
+        else
+        {
+            health = 0;
+            deathStarted = true;
+
+            GetComponent<AircraftController>().StopCombat();
+
+            anim.SetBool("Dead", true);
         }
     }
-     void OnTriggerEnter2D(Collider2D other)
+
+    public void DestroyAircraft(){Destroy(gameObject);}
+
+    void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.tag == "ReflectedFireball"){
-            health--;
+        if (other.tag == "ReflectedFireball" && !deathStarted){
+            TakeDamage(1);
             Destroy(other.gameObject);
-        }
+            }
     }
 }

@@ -10,6 +10,9 @@ TagManager:
   - Bridge
   - Checkpoint
   - Cane
+  - Shield
+  - Fireball
+  - ReflectedFireball
   layers:
   - Default
   - TransparentFX
