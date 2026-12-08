@@ -1,0 +1,857 @@
+fileFormatVersion: 2
+guid: e0c6cd909e481e74c9e65e75db5f9480
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SnakeEnemy_4
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 578
+        width: 104
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d28368b5a4230bb47b694bf7356e3c7b
+      internalID: 1387155715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_5
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 579
+        width: 100
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02d9c1c79b62c2e498bb99d49b0770b7
+      internalID: 1754327653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_9
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 578
+        width: 102
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99a9458d3e2a2fc4696ddf6cf03fda39
+      internalID: 1376604055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_10
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 573
+        width: 106
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 1, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c05ef17531daf34297fce7f0099842f
+      internalID: -233349905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_11
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 570
+        width: 111
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc1d51550c36ae643b21f69ece319b52
+      internalID: 2140171010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_12
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 578
+        width: 99
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58b07a05da9606e4da70842e85cfc08a
+      internalID: 1427761093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_13
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 578
+        width: 108
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f3680dfc0ccf0f458dc4ef657e7da24
+      internalID: -1187502436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_15
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 579
+        width: 102
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12ff6c2f98bb37444a5562e64e38a9fd
+      internalID: -2012533292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 458
+        width: 178
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ae1030e62c04d84a9977b2834567638
+      internalID: 2041266888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_35
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 293
+        width: 110
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f35ceaccb5e59be4da5edbce55600303
+      internalID: -56771340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_37
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 293
+        width: 105
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 299aa23cecb9cbf4fa88a555067f9a39
+      internalID: -1763755937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_38
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 291
+        width: 105
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcb7df5a137acd54c8b34e7872e9d16e
+      internalID: -995520573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_39
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 293
+        width: 101
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd25373824612ea4989ed4db7f739586
+      internalID: -104764471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_40
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 294
+        width: 101
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6938257b23a16e1418ffdd0c6614577f
+      internalID: -2002635777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_41
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 297
+        width: 111
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a90fcf6481c7e0c41be94b058931c976
+      internalID: 1493815887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_42
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 294
+        width: 115
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 265725edc3a80534c9a3300417de2af5
+      internalID: -322568165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_44
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 151
+        width: 115
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40b581a62d85615449b8fd6a3facc723
+      internalID: -1492689663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_45
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 147
+        width: 108
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87a54a1a5c21e234abd3b301c2d0a4dd
+      internalID: 1492597899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_46
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 245
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa7a27fff1575674699ec3051d786eab
+      internalID: 1280467907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_47
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 148
+        width: 115
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61ad0073a0a46d540b0f3cc371149c52
+      internalID: -669791949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_48
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 208
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3055caebb0019cb4c8a1006e1d258792
+      internalID: -961972831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_49
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 149
+        width: 118
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddb4c2ebe755e3746a218db66ee3cd65
+      internalID: 365650559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_50
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 149
+        width: 117
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0fedbf48c4f96b40a4318cb3a433d54
+      internalID: -2120984915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_51
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 145
+        width: 132
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cb3d3429b3bc3441a7ee93cea9d17ad
+      internalID: -448350074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_52
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 148
+        width: 124
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69beb4687885fa642bc28ccbab1a149c
+      internalID: -1346889679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 20
+        width: 105
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fab111de0d524d94da1526d6e5521e6b
+      internalID: 545796012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_57
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 20
+        width: 112
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1de8b71241fc7c47a4f76c51da9cd02
+      internalID: -529470429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_58
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 32
+        width: 298
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba4a3deb572f9f4438074cf5b919c181
+      internalID: 1406120390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_59
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 14
+        width: 162
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f7d171c937ddb041b9d582b7f66e600
+      internalID: -1328567886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_60
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 31
+        width: 160
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17c2450c4e0161a44b4037f52d00a544
+      internalID: 1561385519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_0
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 292
+        width: 93
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc9615405ee27474897ebb614cdc8348
+      internalID: -1368113286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnakeEnemy_1
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 25
+        width: 164
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc32f2b76c055a54487119ee33c2ac45
+      internalID: -470146195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      SnakeEnemy_8: 1424402498
+      SnakeEnemy_22: -1578825442
+      SnakeEnemy_34: -15557593
+      SnakeEnemy_0: -1368113286
+      SnakeEnemy_37: -1763755937
+      SnakeEnemy_2: -597326221
+      SnakeEnemy_7: 1444270883
+      SnakeEnemy_33: 2089118530
+      SnakeEnemy_10: -233349905
+      SnakeEnemy_19: -1513747298
+      SnakeEnemy_23: -1583407893
+      SnakeEnemy_21: 2041266888
+      SnakeEnemy_57: -529470429
+      SnakeEnemy_1: -470146195
+      SnakeEnemy_40: -2002635777
+      SnakeEnemy_52: -1346889679
+      SnakeEnemy_47: -669791949
+      SnakeEnemy_48: -961972831
+      SnakeEnemy_4: 1387155715
+      SnakeEnemy_46: 1280467907
+      SnakeEnemy_39: -104764471
+      SnakeEnemy_58: 1406120390
+      SnakeEnemy_5: 1754327653
+      SnakeEnemy_9: 1376604055
+      SnakeEnemy_31: 1741916739
+      SnakeEnemy_24: 52094337
+      SnakeEnemy_56: 1628642935
+      SnakeEnemy_30: 1219430678
+      SnakeEnemy_43: 802511916
+      SnakeEnemy_11: 2140171010
+      SnakeEnemy_51: -448350074
+      SnakeEnemy_44: -1492689663
+      SnakeEnemy_35: -56771340
+      SnakeEnemy_28: -838080390
+      SnakeEnemy_15: -2012533292
+      SnakeEnemy_20: 1988906290
+      SnakeEnemy_41: 1493815887
+      SnakeEnemy_55: -1167084497
+      SnakeEnemy_27: 1403797505
+      SnakeEnemy_25: -665207825
+      SnakeEnemy_42: -322568165
+      SnakeEnemy_29: -1827108567
+      SnakeEnemy_60: 1561385519
+      SnakeEnemy_49: 365650559
+      SnakeEnemy_54: 545796012
+      SnakeEnemy_38: -995520573
+      SnakeEnemy_53: 1610049563
+      SnakeEnemy_17: -1290521766
+      SnakeEnemy_26: 1920230461
+      SnakeEnemy_61: -73323337
+      SnakeEnemy_59: -1328567886
+      SnakeEnemy_6: -862973435
+      SnakeEnemy_36: -1601026643
+      SnakeEnemy_14: -1598608186
+      SnakeEnemy_12: 1427761093
+      SnakeEnemy_45: 1492597899
+      SnakeEnemy_3: -1389027905
+      SnakeEnemy_50: -2120984915
+      SnakeEnemy_32: -275556577
+      SnakeEnemy_13: -1187502436
+      SnakeEnemy_16: -130216638
+      SnakeEnemy_18: -1989041599
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

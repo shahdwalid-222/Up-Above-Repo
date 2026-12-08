@@ -9,6 +9,7 @@ TagManager:
   - HouseBalloons
   - Bridge
   - Checkpoint
+  - Cane
   layers:
   - Default
   - TransparentFX
@@ -51,4 +52,7 @@ TagManager:
     locked: 0
   - name: FG
     uniqueID: 2652081991
+    locked: 0
+  - name: Ground
+    uniqueID: 4266354047
     locked: 0
