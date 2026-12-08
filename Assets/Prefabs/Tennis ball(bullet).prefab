@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 8539747263994132356}
   - component: {fileID: 2501475794723274070}
   - component: {fileID: 3634163019361727004}
+  - component: {fileID: -2204330602013832198}
   m_Layer: 0
   m_Name: Tennis ball(bullet)
   m_TagString: Untagged
@@ -28,7 +29,7 @@ Transform:
   m_GameObject: {fileID: 8383610727997590556}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -4.28, y: -1.25, z: 0}
-  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
+  m_LocalScale: {x: 0.4, y: 0.4, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -123,3 +124,16 @@ CircleCollider2D:
   m_Offset: {x: -0.0038850307, y: -0.054543972}
   serializedVersion: 2
   m_Radius: 0.63203025
+--- !u!114 &-2204330602013832198
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8383610727997590556}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44c7e5dd4a16c944bbc66c8bf43e3cca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  damage: 1

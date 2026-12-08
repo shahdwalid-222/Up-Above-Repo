@@ -5,21 +5,23 @@ using UnityEngine.SceneManagement;
 
 public class BossSceneTransition : MonoBehaviour
 {
-
     public string BossFightscene;
-    // Start is called before the first frame update
+
     void Start()
     {
         
     }
+
     void OnTriggerEnter2D(Collider2D other)
     {
         if (other.tag == "Player")
         {
-            SceneManager.LoadScene(BossFightscene);
+           
+        AudioScript.Instance.PlayMusic(AudioScript.Instance.Dogmusic);
+        SceneManager.LoadScene(BossFightscene);
         }
     }
-    // Update is called once per frame
+
     void Update()
     {
         

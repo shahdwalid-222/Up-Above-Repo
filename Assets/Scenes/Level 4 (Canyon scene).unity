@@ -2445,6 +2445,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Audio Source
       objectReference: {fileID: 0}
+    - target: {fileID: 565231089011598025, guid: 7fdcac36ea6c7a643b1ab755a3e5af09, type: 3}
+      propertyPath: Dogmusic
+      value: 
+      objectReference: {fileID: 8300000, guid: 08b52d8421350184aa3df312e1d49aa8, type: 3}
     - target: {fileID: 565231089011598026, guid: 7fdcac36ea6c7a643b1ab755a3e5af09, type: 3}
       propertyPath: Loop
       value: 1
@@ -6494,11 +6498,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5876178780708066807, guid: bc31dccf9f205f045aec634d7e9ac521, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -5.66
+      value: -0.3
       objectReference: {fileID: 0}
     - target: {fileID: 5876178780708066807, guid: bc31dccf9f205f045aec634d7e9ac521, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.49
+      value: -14.2
       objectReference: {fileID: 0}
     - target: {fileID: 5876178780708066807, guid: bc31dccf9f205f045aec634d7e9ac521, type: 3}
       propertyPath: m_LocalPosition.z

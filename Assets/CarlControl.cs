@@ -7,6 +7,7 @@ public class CarlControl : MonoBehaviour
     private Animator anim;
     private bool isActive= false;
     public KeyCode R,L,sb,roll,H,T,C;
+    public bool isRolling = false;
     public float speed ,height;
     public Transform groundcheck;
     public float Groundcheckradius;
@@ -17,6 +18,7 @@ public class CarlControl : MonoBehaviour
     public GameObject tennisball;
     public Transform ShootingPoint;
     public float tennisballSpeed;
+    private bool hasThrownInCurrentAction = false;
 
 
     // Start is called before the first frame update
@@ -24,12 +26,27 @@ public class CarlControl : MonoBehaviour
     {
         anim = GetComponent<Animator>();
     }   
-        //TAGROBA
-    public void throwTennis(){
-        GameObject Ball = Instantiate(tennisball,ShootingPoint.position,ShootingPoint.rotation);
-        Ball.GetComponent<Rigidbody2D>().velocity=new Vector2 (tennisballSpeed,0); 
-        Destroy (Ball,10f);
+    
+    public void throwTennis()
+{
+    if (hasThrownInCurrentAction) return;
+    if (tennisball == null || ShootingPoint == null) return;
+
+    hasThrownInCurrentAction = true;
+
+    GameObject Ball = Instantiate(tennisball, ShootingPoint.position, ShootingPoint.rotation);
+
+    SpriteRenderer sr = GetComponent<SpriteRenderer>();
+    float dir = (sr != null && sr.flipX) ? 1f : -1f;
+
+    Rigidbody2D rb = Ball.GetComponent<Rigidbody2D>();
+    if (rb != null)
+    {
+        rb.velocity = new Vector2(dir * tennisballSpeed, 0f);
     }
+
+    Destroy(Ball, 10f);
+}
      
 
 
@@ -66,6 +83,7 @@ public class CarlControl : MonoBehaviour
         if (Input.GetKeyDown(roll) && !isActive && !anim.GetBool("isDamage"))
         {
             isActive = true;
+            isRolling = true;
             anim.SetTrigger("Roll");
         }
 
@@ -75,13 +93,18 @@ public class CarlControl : MonoBehaviour
             AudioScript.Instance.PlayMusicSFX(Hitsound);
         }
 
-        if(Input.GetKeyDown(T) && !isActive && !anim.GetBool("isDamage") && PlayerStats.score1 > 0){
-            isActive = true;
-            anim.SetTrigger("Throw");
-            AudioScript.Instance.PlayMusicSFX(Throwsound);
-            PlayerStats.score1--;
-
-        }    
+        if (Input.GetKeyDown(T) && !isActive && !anim.GetBool("isDamage") && PlayerStats.score1 > 0)
+        {
+        isActive = true;
+        hasThrownInCurrentAction = false;
+        anim.SetTrigger("Throw");
+        if (Throwsound && AudioScript.Instance)
+        {
+        AudioScript.Instance.PlayMusicSFX(Throwsound);
+        }
+        PlayerStats.score1--;
+        throwTennis();
+        }   
 
         bool crouching = Input.GetKey(C) && grounded && !anim.GetBool("isDamage");
         anim.SetBool("Crouch", crouching);
@@ -109,5 +132,7 @@ public class CarlControl : MonoBehaviour
     }
      public void end(){
         isActive = false;
+        isRolling = false;
+        hasThrownInCurrentAction = false;
     }
 }
