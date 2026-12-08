@@ -5,7 +5,13 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
+  - enabled: 0
+    path: 
+    guid: 00000000000000000000000000000000
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 2cda990e2423bbf4892e6590ba056729
+    path: Assets/Scenes/Level 4 (Canyon scene).unity
+    guid: e6b7c57f147673a4bb129c1c44cfa943
+  - enabled: 1
+    path: Assets/Scenes/BossFightscene.unity
+    guid: bdeb6dfa115a7804b8cac509140573bd
   m_configObjects: {}

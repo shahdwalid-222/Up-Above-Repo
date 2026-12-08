@@ -155,7 +155,7 @@ MonoBehaviour:
   roll: 114
   H: 104
   T: 116
-  C: 306
+  C: 274
   speed: 7
   height: 12
   groundcheck: {fileID: 5876178780733723512}

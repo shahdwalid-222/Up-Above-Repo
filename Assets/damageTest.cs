@@ -20,9 +20,9 @@ public class damageTest : MonoBehaviour
 
      void OnTriggerEnter2D(Collider2D other)
     {
-         AudioScript.Instance.PlayMusicSFX(Damagesound);
         if(other.tag == "Player"){
             FindObjectOfType<PlayerStats>().TakeDamage(1);
+            AudioScript.Instance.PlayMusicSFX(Damagesound);
     }
     }
 }
