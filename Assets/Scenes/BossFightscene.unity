@@ -457,8 +457,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 300163838}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 11.9774, y: -4.3175, z: 0}
-  m_LocalScale: {x: 9.331295, y: 0.7625, z: 1}
+  m_LocalPosition: {x: 11.6261, y: -4.3175, z: 0}
+  m_LocalScale: {x: 9.468466, y: 0.7625, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -670,7 +670,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 7008550158913326541, guid: 1d3b53e6b6c5d824db855c2676edbd85, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -835
+      value: -755.1
       objectReference: {fileID: 0}
     - target: {fileID: 7008550158913326541, guid: 1d3b53e6b6c5d824db855c2676edbd85, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -678,7 +678,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7008550159331870670, guid: 1d3b53e6b6c5d824db855c2676edbd85, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -835
+      value: -755.1
       objectReference: {fileID: 0}
     - target: {fileID: 7008550159331870670, guid: 1d3b53e6b6c5d824db855c2676edbd85, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -851,8 +851,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 583306709}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.08, y: 0.09, z: 0}
-  m_LocalScale: {x: 2.3459282, y: 1.763961, z: 1}
+  m_LocalPosition: {x: -0.8452, y: 0.09, z: 0}
+  m_LocalScale: {x: 2.4960675, y: 1.763961, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1004,7 +1004,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 667445833}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -11.39, y: -0.43992993, z: -14.457916}
+  m_LocalPosition: {x: -13, y: -0.43992993, z: -14.457916}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1817,6 +1817,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fa34397ff027e09468de40d03ee098e5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  nextScene: 11
+  completedScene: 4
   player: {fileID: 1164004141}
   moveSpeed: 2
   dashSpeed: 7

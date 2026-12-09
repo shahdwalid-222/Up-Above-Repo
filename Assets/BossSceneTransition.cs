@@ -16,7 +16,6 @@ public class BossSceneTransition : MonoBehaviour
     {
         if (other.tag == "Player")
         {
-           
         AudioScript.Instance.PlayMusic(AudioScript.Instance.Dogmusic);
         SceneManager.LoadScene(BossFightscene);
         }

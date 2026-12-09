@@ -5,7 +5,7 @@ using UnityEngine;
 public class WalkingScorpion : EnemyController4
 {
 
-void start()
+void Start()
 {
     sr= GetComponent<SpriteRenderer>();
     sr.flipX =false;

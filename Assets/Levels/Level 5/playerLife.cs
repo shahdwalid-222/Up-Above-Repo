@@ -3,11 +3,12 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
  using TMPro;
+using UnityEngine.SceneManagement;
 
 public class playerLife : MonoBehaviour
 {
     public int health =10;
-    public int hearts=5;
+    public int hearts=1;
     private float flickerTime=0f;
     public float flickerDuration=0.1f;
     private SpriteRenderer sr;
@@ -57,52 +58,37 @@ public class playerLife : MonoBehaviour
     }
     public void TakeDamage(int damage)
     {
-        if (isImmune || isActive)
+        if (anim.GetBool("isDamage") || isActive)
         {
             return;
         }
-
-        if (anim != null)
+        anim.SetBool("isDamage",true);
+        
+        if (isImmune == false)
+    {
+        health = health-damage;
+        if (health<0) 
+            health=0; 
+            FullHeart.fillAmount= this.health/10f;
+        if(hearts>0 && health>0)
         {
-            anim.SetBool("isDamage", true);
-        }
-
-        health -= damage;
-        if (health < 0)
-        {
-            health = 0;
-        }
-
-        if (FullHeart != null)
-            FullHeart.fillAmount = health / 10f;
-
-        if (health == 0)
-        {
+          //  FindObjectOfType<LevelManager>().RespawnPlayer();
+          //  health=10;
+            FullHeart.fillAmount= this.health/10f;
             hearts--;
-
-            if (hearts > 0)
-            {
-                FindObjectOfType<LevelManager>().RespawnPlayer();
-                health = 10;
-
-                if (FullHeart != null)
-                    FullHeart.fillAmount = health / 10f;
-            }
-            else
-            {
-                Debug.Log("GameOver");
-                Destroy(this.gameObject);
-                return;
-            }
         }
-
+        else if (hearts==0 && health==0)
+        {
+            Debug.Log("GameOver");
+            Destroy(this.gameObject);
+            SceneManager.LoadScene(2);
+        }
         Debug.Log("Player Health:" + health.ToString());
-        Debug.Log("Player Hearts:" + hearts.ToString());
-
-        isImmune = true;
-        immunityTime = 0f;
-    
-}
+        Debug.Log("Player Hearts:" + hearts.ToString());  
+    }
+        isImmune=true;
+        immunityTime=0f;
+    }
 public void EndDamage()
     {
         if (anim != null)

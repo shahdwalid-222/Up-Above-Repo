@@ -29,8 +29,12 @@ public class LevelManagerLvL6 : MonoBehaviour
     
     void Start()
     {
-        if (checkpointNumber > 0){
+        if (checkpointNumber == 2){
             RespawnPlayer();
+        }
+        else if (checkpointNumber == 1)
+        {
+            SceneManager.LoadScene(2);
         }
         else{
             StartTakeoff();

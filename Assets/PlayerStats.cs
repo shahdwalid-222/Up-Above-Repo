@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using UnityEngine.SceneManagement;
+
 
 public class PlayerStats : MonoBehaviour
 {
@@ -11,7 +13,7 @@ public class PlayerStats : MonoBehaviour
     private bool grounded ;
     public float speed;
     private int health=10;
-    private int hearts=5;
+    private int hearts=1;
     public static int score =0;
     public static int score1 =0;
     public Image FullHeart;
@@ -84,13 +86,12 @@ public class PlayerStats : MonoBehaviour
     {
         health = health-damage;
         if (health<0) 
-            health=0;
-           
+            health=0; 
             FullHeart.fillAmount= this.health/10f;
-        if(hearts>0 && health==0)
+        if(hearts>0 && health>0)
         {
-            FindObjectOfType<LevelManager>().RespawnPlayer();
-            health=2; 
+          //  FindObjectOfType<LevelManager>().RespawnPlayer();
+          //  health=10;
             FullHeart.fillAmount= this.health/10f;
             hearts--;
         }
@@ -98,6 +99,7 @@ public class PlayerStats : MonoBehaviour
         {
             Debug.Log("GameOver");
             Destroy(this.gameObject);
+            SceneManager.LoadScene(2);
         }
         Debug.Log("Player Health:" + health.ToString());
         Debug.Log("Player Hearts:" + hearts.ToString());  
@@ -122,6 +124,7 @@ public class PlayerStats : MonoBehaviour
         {
             Debug.Log("GameOver");
             Destroy(this.gameObject);
+            SceneManager.LoadScene(2);
             return;
         }
         FindObjectOfType<LevelManager>().RespawnPlayer();
