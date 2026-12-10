@@ -9,7 +9,7 @@ public class NavigationControllerL1 : MonoBehaviour
     public int level1Scene = 1;
     public int videoScene = 5;
     public int level2Scene = 6;
-
+    public static int LastLevel =1;
     public static int nextLevel = -1;
 
     public void onClickStart()
@@ -25,8 +25,7 @@ public class NavigationControllerL1 : MonoBehaviour
 
     public void onClickRestart()
     {
-        nextLevel = -1;
-        SceneManager.LoadScene(level1Scene);
+       SceneManager.LoadScene(LastLevel);
     }
 
     public void onClickLevel2()

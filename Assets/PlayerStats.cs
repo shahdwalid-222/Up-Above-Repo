@@ -99,6 +99,7 @@ public class PlayerStats : MonoBehaviour
         {
             Debug.Log("GameOver");
             Destroy(this.gameObject);
+            NavigationControllerL1.LastLevel = SceneManager.GetActiveScene().buildIndex;
             SceneManager.LoadScene(2);
         }
         Debug.Log("Player Health:" + health.ToString());
@@ -124,6 +125,7 @@ public class PlayerStats : MonoBehaviour
         {
             Debug.Log("GameOver");
             Destroy(this.gameObject);
+            NavigationControllerL1.LastLevel = SceneManager.GetActiveScene().buildIndex;
             SceneManager.LoadScene(2);
             return;
         }

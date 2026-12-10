@@ -41,6 +41,11 @@ public class Dialogue_L2 : MonoBehaviour
 
     void Update()
     {
+        if (dialogueSentences != null && Input.GetKeyDown(KeyCode.P))
+        {
+            SkipDialogue();
+        }
+
         if (dialogueSentences != null && index < dialogueSentences.Length)
         {
             if (textDisplay.text == dialogueSentences[index])
@@ -68,5 +73,16 @@ public class Dialogue_L2 : MonoBehaviour
             playerRB.constraints = RigidbodyConstraints2D.None;
             playerRB.constraints = RigidbodyConstraints2D.FreezeRotation;
         }
+    }
+
+    public void SkipDialogue()
+    {
+        if (dialogueSentences == null)
+        {
+            return;
+        }
+        StopAllCoroutines();
+        index = dialogueSentences.Length - 1;
+        NextSentence();
     }
 }

@@ -69,6 +69,20 @@ public class DialogueManager : MonoBehaviour
 
     void Update()
     {
+        if (dialogueSentences != null && Input.GetKeyDown(KeyCode.P))
+        {
+            SkipDialogue();
+        }
+    }
 
+    public void SkipDialogue()
+    {
+        if (dialogueSentences == null)
+        {
+            return;
+        }
+        StopAllCoroutines();
+        index = dialogueSentences.Length - 1;
+        NextSentence();
     }
 }

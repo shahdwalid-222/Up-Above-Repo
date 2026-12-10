@@ -63,6 +63,7 @@ public class BalloonStatsL1 : MonoBehaviour
         }
         else if (lives == 0 && balloons == 0)
         {
+            NavigationControllerL1.LastLevel = SceneManager.GetActiveScene().buildIndex;
             SceneManager.LoadScene(gameOverScene);
         }
     }

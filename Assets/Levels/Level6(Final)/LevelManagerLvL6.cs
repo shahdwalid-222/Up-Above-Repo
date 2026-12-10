@@ -34,6 +34,7 @@ public class LevelManagerLvL6 : MonoBehaviour
         }
         else if (checkpointNumber == 1)
         {
+            NavigationControllerL1.LastLevel = SceneManager.GetActiveScene().buildIndex;
             SceneManager.LoadScene(2);
         }
         else{

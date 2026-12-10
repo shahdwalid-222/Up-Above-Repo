@@ -26,9 +26,10 @@
 
         void Update()
         {
-            
+       
         }
-        public void PlayMusicSFX(AudioClip clip)
+       
+      public void PlayMusicSFX(AudioClip clip)
         {
             sfxSource.clip=clip;
             sfxSource.Play();
@@ -38,5 +39,4 @@
             musicSource.clip=clip;
             musicSource.Play();
         }
-
     }

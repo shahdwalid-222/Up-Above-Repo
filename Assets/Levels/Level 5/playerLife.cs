@@ -39,6 +39,7 @@ public class playerLife : MonoBehaviour
             {
                 isImmune = false;
                 sr.enabled = true;
+                anim.SetBool("isDamage", false);
             }
         }
     }
@@ -77,10 +78,11 @@ public class playerLife : MonoBehaviour
             FullHeart.fillAmount= this.health/10f;
             hearts--;
         }
-        else if (hearts==0 && health==0)
+        else if (health==0)
         {
             Debug.Log("GameOver");
             Destroy(this.gameObject);
+            NavigationControllerL1.LastLevel = SceneManager.GetActiveScene().buildIndex;
             SceneManager.LoadScene(2);
         }
         Debug.Log("Player Health:" + health.ToString());

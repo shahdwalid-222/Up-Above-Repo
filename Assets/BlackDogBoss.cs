@@ -133,6 +133,10 @@ void Start()
 
     void BossDefeated()
     {
+        if (AudioScript.Instance != null)
+        {
+            AudioScript.Instance.musicSource.Stop();
+        }
         NavigationControllerL1.nextLevel = nextScene;
         SceneManager.LoadScene(completedScene);
     }
